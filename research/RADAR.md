@@ -1,6 +1,6 @@
 # Crypto research radar
 
-Updated 2026-11-29 01:53 UTC
+Updated 2026-11-29 03:30 UTC
 
 **RESEARCH ONLY — NO REAL TRADES OR AUTOMATIC MEME-COIN BUYS.**
 Signals are alerts, not predictions; a high FOMO score can mean extreme downside risk.
@@ -9,8 +9,8 @@ Signals are alerts, not predictions; a high FOMO score can mean extreme downside
 
 | Market | Alert | 15m move | Relative 5m volume | Last quote |
 |---|---|---:|---:|---:|
-| Binance BTC spot | NO_SIGNAL | +0.11% | 0.50x | $59,266.14 |
-| Hyperliquid BTC perpetual | NO_SIGNAL | +0.10% | 1.28x | $59,230.00 |
+| Binance BTC spot | NO_SIGNAL | -0.11% | 0.99x | $59,342.68 |
+| Hyperliquid BTC perpetual | NO_SIGNAL | -0.11% | 0.34x | $59,309.00 |
 
 ## Recently profiled token research candidates
 
@@ -21,8 +21,7 @@ No position sizing or buy action is authorized for these tokens.
 
 | Chain | Symbol | Pair age | Liquidity (USD) | 24h volume (USD) | Address |
 |---|---|---:|---:|---:|---|
-| bsc | BIBI | 5.3h | $64,628 | $1,055,580 | `0x8Ed65965ea1993f543478aBb0CCef4267C29D8cF` |
-| solana | SIS | 2.8h | $111,874 | $1,690,903 | `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump` |
+| solana | MoonDoge | 3.1h | $50,339 | $490,995 | `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump` |
 
 ## Watched Hyperliquid wallets
 
