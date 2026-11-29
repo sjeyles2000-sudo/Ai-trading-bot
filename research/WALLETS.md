@@ -1,6 +1,6 @@
 # Public wallet research leaderboard
 
-Fetched: 2026-11-28 04:41 UTC
+Fetched: 2026-11-29 04:44 UTC
 
 **RESEARCH ONLY — NO REAL ORDERS, NO COPY TRADING.**
 
@@ -11,11 +11,11 @@ can invalidate apparent performance. ROI is a source-reported fraction.
 
 | Wallet | Account value USD | 30d PnL USD | 30d ROI | 30d volume USD |
 |---|---:|---:|---:|---:|
-| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $124,328,481 | $46,583,404 | 33.8% | $25,455,117,635 |
-| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $31,759,528 | $37,682,538 | 76.0% | $2,335,071,882 |
-| \`0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00\` | $85,083,249 | $29,034,119 | 50.5% | $16,478,474,919 |
-| \`0x0b8aa35c28b7c6ab18f11dc168f437a8a69fd4f8\` | $38,152,187 | $21,703,656 | 99.2% | $1,042,578,023 |
-| \`0x15a4f009bb324a3fb9e36137136b201e3fe0dfdb\` | $42,929,748 | $17,971,020 | 58.0% | $202,414,021 |
+| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $125,116,831 | $43,860,007 | 32.0% | $24,119,063,345 |
+| \`0x45d26f28196d226497130c4bac709d808fed4029\` | $49,984,808 | $42,411,427 | 141.3% | $7,756,963 |
+| \`0xdf954bbe619273a56e0cfa90dad8382195dc7d72\` | $55,138,798 | $33,615,313 | 73.6% | $319,002,483 |
+| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $29,563,418 | $32,278,189 | 56.8% | $2,270,352,592 |
+| \`0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00\` | $85,746,805 | $26,062,233 | 42.6% | $16,084,508,648 |
 
 ## Recent public fills (last 24h)
 
@@ -23,37 +23,29 @@ Fills are **observations**, not authorized buy signals or evidence of profit.
 
 | Wallet | UTC | Coin | Fill direction | Price USD | Quantity |
 |---|---|---|---|---:|---:|
-| \`0x87f9cd15f5…\` | 11-27 14:49 | BTC | Close Short | $59,508.0000 | 0.0004 |
-| \`0x87f9cd15f5…\` | 11-27 14:49 | BTC | Long > Short | $59,499.0000 | 0.9456 |
-| \`0x87f9cd15f5…\` | 11-27 14:49 | BTC | Close Long | $59,533.0000 | 0.0034 |
-| \`0x87f9cd15f5…\` | 11-27 14:49 | BTC | Close Long | $59,533.0000 | 0.0042 |
-| \`0x87f9cd15f5…\` | 11-27 14:49 | BTC | Close Long | $59,524.0000 | 0.3131 |
-| \`0x87f9cd15f5…\` | 11-27 14:48 | BTC | Close Long | $59,509.0000 | 0.0002 |
-| \`0x87f9cd15f5…\` | 11-27 14:48 | BTC | Close Long | $59,509.0000 | 1.2361 |
-| \`0x87f9cd15f5…\` | 11-27 14:48 | BTC | Close Long | $59,486.0000 | 0.0468 |
-| \`0x7fdafde5cf…\` | 11-28 04:41 | xyz:GOLD | Open Short | $3,665.9000 | 0.0157 |
-| \`0x7fdafde5cf…\` | 11-28 04:41 | xyz:GOLD | Open Short | $3,665.9000 | 0.0354 |
-| \`0x7fdafde5cf…\` | 11-28 04:41 | xyz:CRCL | Open Short | $49.7140 | 2.1620 |
-| \`0x7fdafde5cf…\` | 11-28 04:41 | xyz:GOLD | Open Short | $3,665.9000 | 0.0175 |
-| \`0x7fdafde5cf…\` | 11-28 04:41 | xyz:GOLD | Open Short | $3,665.9000 | 0.0032 |
-| \`0x7fdafde5cf…\` | 11-28 04:41 | xyz:GOLD | Open Short | $3,665.9000 | 0.0263 |
-| \`0x7fdafde5cf…\` | 11-28 04:41 | xyz:GOLD | Open Short | $3,665.9000 | 0.0032 |
-| \`0x7fdafde5cf…\` | 11-28 04:41 | xyz:GOLD | Open Short | $3,665.9000 | 0.0340 |
-| \`0xecb63caa47…\` | 11-28 04:41 | @272 | Sell | $750.7400 | 0.4218 |
-| \`0xecb63caa47…\` | 11-28 04:41 | @1192 | Buy | $91.7330 | 0.1000 |
-| \`0xecb63caa47…\` | 11-28 04:41 | WLFI | Open Long | $0.0259 | 7964.0000 |
-| \`0xecb63caa47…\` | 11-28 04:41 | @272 | Sell | $750.3700 | 0.3240 |
-| \`0xecb63caa47…\` | 11-28 04:41 | @156 | Sell | $71.5770 | 0.2600 |
-| \`0xecb63caa47…\` | 11-28 04:41 | SPX | Close Long | $0.2745 | 58.4000 |
-| \`0xecb63caa47…\` | 11-28 04:41 | @272 | Sell | $750.3400 | 0.3426 |
-| \`0xecb63caa47…\` | 11-28 04:41 | CRV | Close Short | $0.1741 | 207.0000 |
-| \`0x0b8aa35c28…\` | 11-27 14:31 | HYPE | Close Short | $64.9630 | 20.7600 |
-| \`0x0b8aa35c28…\` | 11-27 14:30 | HYPE | Close Short | $65.0850 | 3.6400 |
-| \`0x0b8aa35c28…\` | 11-27 14:30 | HYPE | Close Short | $65.0850 | 2.6700 |
-| \`0x0b8aa35c28…\` | 11-27 14:30 | HYPE | Close Short | $65.0850 | 2.6700 |
-| \`0x0b8aa35c28…\` | 11-27 14:30 | HYPE | Close Short | $65.0840 | 2.6700 |
-| \`0x0b8aa35c28…\` | 11-27 14:30 | HYPE | Close Short | $65.0840 | 2.6700 |
-| \`0x0b8aa35c28…\` | 11-27 14:30 | HYPE | Close Short | $65.0830 | 23.2000 |
-| \`0x0b8aa35c28…\` | 11-27 14:30 | HYPE | Close Short | $65.0830 | 23.2000 |
+| \`0xdf954bbe61…\` | 11-29 04:44 | VVV | Close Short | $25.6940 | 4.6000 |
+| \`0xdf954bbe61…\` | 11-29 04:44 | BERA | Open Long | $0.0724 | 140.0000 |
+| \`0xdf954bbe61…\` | 11-29 04:44 | BERA | Open Long | $0.0724 | 3283.1000 |
+| \`0xdf954bbe61…\` | 11-29 04:44 | BERA | Open Long | $0.0724 | 2401.6000 |
+| \`0xdf954bbe61…\` | 11-29 04:44 | BERA | Open Long | $0.0724 | 0.3000 |
+| \`0xdf954bbe61…\` | 11-29 04:44 | BERA | Open Long | $0.0724 | 158.6000 |
+| \`0xdf954bbe61…\` | 11-29 04:44 | BERA | Open Long | $0.0724 | 5526.4000 |
+| \`0xdf954bbe61…\` | 11-29 04:42 | xyz:NVDA | Open Long | $149.4000 | 0.0700 |
+| \`0x7fdafde5cf…\` | 11-29 04:44 | BTC | Close Short | $59,261.0000 | 0.0003 |
+| \`0x7fdafde5cf…\` | 11-29 04:44 | DOGE | Close Long | $0.0563 | 601.0000 |
+| \`0x7fdafde5cf…\` | 11-29 04:44 | BTC | Close Short | $59,261.0000 | 0.0002 |
+| \`0x7fdafde5cf…\` | 11-29 04:44 | XPL | Close Short | $0.0458 | 2444.0000 |
+| \`0x7fdafde5cf…\` | 11-29 04:44 | DOGE | Close Long | $0.0563 | 442.0000 |
+| \`0x7fdafde5cf…\` | 11-29 04:44 | DOGE | Close Long | $0.0563 | 363.0000 |
+| \`0x7fdafde5cf…\` | 11-29 04:44 | ZEC | Close Short | $722.9200 | 0.2800 |
+| \`0x7fdafde5cf…\` | 11-29 04:44 | xyz:GOLD | Open Short | $3,660.2000 | 0.0218 |
+| \`0xecb63caa47…\` | 11-29 04:44 | @272 | Sell | $722.5000 | 0.4295 |
+| \`0xecb63caa47…\` | 11-29 04:44 | xyz:SP500 | Open Short | $7,297.4000 | 0.6940 |
+| \`0xecb63caa47…\` | 11-29 04:44 | MET | Close Long | $0.1685 | 115.0000 |
+| \`0xecb63caa47…\` | 11-29 04:44 | MET | Close Long | $0.1685 | 115.0000 |
+| \`0xecb63caa47…\` | 11-29 04:44 | CASHCAT | Open Short | $0.0422 | 498.0000 |
+| \`0xecb63caa47…\` | 11-29 04:44 | VVV | Close Short | $25.6780 | 11.6900 |
+| \`0xecb63caa47…\` | 11-29 04:44 | VVV | Close Short | $25.6860 | 11.6800 |
+| \`0xecb63caa47…\` | 11-29 04:44 | SOL | Open Short | $70.3070 | 3.1100 |
 
 The public feed is not audited or guaranteed complete. No wallets are connected or controlled.
