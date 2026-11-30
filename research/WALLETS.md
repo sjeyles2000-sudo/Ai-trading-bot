@@ -1,6 +1,6 @@
 # Public wallet research leaderboard
 
-Fetched: 2026-11-29 04:44 UTC
+Fetched: 2026-11-30 04:50 UTC
 
 **RESEARCH ONLY — NO REAL ORDERS, NO COPY TRADING.**
 
@@ -11,11 +11,11 @@ can invalidate apparent performance. ROI is a source-reported fraction.
 
 | Wallet | Account value USD | 30d PnL USD | 30d ROI | 30d volume USD |
 |---|---:|---:|---:|---:|
-| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $125,116,831 | $43,860,007 | 32.0% | $24,119,063,345 |
-| \`0x45d26f28196d226497130c4bac709d808fed4029\` | $49,984,808 | $42,411,427 | 141.3% | $7,756,963 |
-| \`0xdf954bbe619273a56e0cfa90dad8382195dc7d72\` | $55,138,798 | $33,615,313 | 73.6% | $319,002,483 |
-| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $29,563,418 | $32,278,189 | 56.8% | $2,270,352,592 |
-| \`0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00\` | $85,746,805 | $26,062,233 | 42.6% | $16,084,508,648 |
+| \`0x484bc1608211d0604bf70bae72792a56884562f8\` | $45,915,614 | $12,831,900 | 138.4% | $31,025,527 |
+| \`0x4ba3979955f52158c0e4e3378b18985475182ce2\` | $23,612,977 | $10,958,203 | 148.1% | $56,229,899 |
+| \`0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66\` | $45,531,040 | $8,436,509 | 158.0% | $286,526,857 |
+| \`0xd4c1f7e8d876c4749228d515473d36f919583d1d\` | $1,772,822 | $6,436,732 | 67.0% | $693,396,887 |
+| \`0x37b81ab9e3ab04b9e3738e4891621205aaa31fd5\` | $11,948,495 | $6,185,795 | 303.4% | $89,501,263 |
 
 ## Recent public fills (last 24h)
 
@@ -23,29 +23,21 @@ Fills are **observations**, not authorized buy signals or evidence of profit.
 
 | Wallet | UTC | Coin | Fill direction | Price USD | Quantity |
 |---|---|---|---|---:|---:|
-| \`0xdf954bbe61…\` | 11-29 04:44 | VVV | Close Short | $25.6940 | 4.6000 |
-| \`0xdf954bbe61…\` | 11-29 04:44 | BERA | Open Long | $0.0724 | 140.0000 |
-| \`0xdf954bbe61…\` | 11-29 04:44 | BERA | Open Long | $0.0724 | 3283.1000 |
-| \`0xdf954bbe61…\` | 11-29 04:44 | BERA | Open Long | $0.0724 | 2401.6000 |
-| \`0xdf954bbe61…\` | 11-29 04:44 | BERA | Open Long | $0.0724 | 0.3000 |
-| \`0xdf954bbe61…\` | 11-29 04:44 | BERA | Open Long | $0.0724 | 158.6000 |
-| \`0xdf954bbe61…\` | 11-29 04:44 | BERA | Open Long | $0.0724 | 5526.4000 |
-| \`0xdf954bbe61…\` | 11-29 04:42 | xyz:NVDA | Open Long | $149.4000 | 0.0700 |
-| \`0x7fdafde5cf…\` | 11-29 04:44 | BTC | Close Short | $59,261.0000 | 0.0003 |
-| \`0x7fdafde5cf…\` | 11-29 04:44 | DOGE | Close Long | $0.0563 | 601.0000 |
-| \`0x7fdafde5cf…\` | 11-29 04:44 | BTC | Close Short | $59,261.0000 | 0.0002 |
-| \`0x7fdafde5cf…\` | 11-29 04:44 | XPL | Close Short | $0.0458 | 2444.0000 |
-| \`0x7fdafde5cf…\` | 11-29 04:44 | DOGE | Close Long | $0.0563 | 442.0000 |
-| \`0x7fdafde5cf…\` | 11-29 04:44 | DOGE | Close Long | $0.0563 | 363.0000 |
-| \`0x7fdafde5cf…\` | 11-29 04:44 | ZEC | Close Short | $722.9200 | 0.2800 |
-| \`0x7fdafde5cf…\` | 11-29 04:44 | xyz:GOLD | Open Short | $3,660.2000 | 0.0218 |
-| \`0xecb63caa47…\` | 11-29 04:44 | @272 | Sell | $722.5000 | 0.4295 |
-| \`0xecb63caa47…\` | 11-29 04:44 | xyz:SP500 | Open Short | $7,297.4000 | 0.6940 |
-| \`0xecb63caa47…\` | 11-29 04:44 | MET | Close Long | $0.1685 | 115.0000 |
-| \`0xecb63caa47…\` | 11-29 04:44 | MET | Close Long | $0.1685 | 115.0000 |
-| \`0xecb63caa47…\` | 11-29 04:44 | CASHCAT | Open Short | $0.0422 | 498.0000 |
-| \`0xecb63caa47…\` | 11-29 04:44 | VVV | Close Short | $25.6780 | 11.6900 |
-| \`0xecb63caa47…\` | 11-29 04:44 | VVV | Close Short | $25.6860 | 11.6800 |
-| \`0xecb63caa47…\` | 11-29 04:44 | SOL | Open Short | $70.3070 | 3.1100 |
+| \`0x77375a8c9d…\` | 11-30 04:50 | NEAR | Close Short | $2.9932 | 1953.3000 |
+| \`0x77375a8c9d…\` | 11-30 04:50 | NEAR | Close Short | $2.9932 | 81.0000 |
+| \`0x77375a8c9d…\` | 11-30 04:50 | ZEC | Close Short | $769.2700 | 0.5600 |
+| \`0x77375a8c9d…\` | 11-30 04:50 | ZEC | Close Short | $769.2700 | 0.6300 |
+| \`0x77375a8c9d…\` | 11-30 04:50 | ZEC | Close Short | $769.2700 | 0.6600 |
+| \`0x77375a8c9d…\` | 11-30 04:50 | ZEC | Close Short | $769.2700 | 0.9200 |
+| \`0x77375a8c9d…\` | 11-30 04:50 | ZEC | Close Short | $769.2700 | 0.4000 |
+| \`0x77375a8c9d…\` | 11-30 04:50 | ZEC | Close Short | $769.2700 | 0.0200 |
+| \`0xd4c1f7e8d8…\` | 11-30 04:42 | BNB | Close Long | $555.7100 | 0.7800 |
+| \`0xd4c1f7e8d8…\` | 11-30 04:42 | BNB | Close Long | $555.6900 | 0.1100 |
+| \`0xd4c1f7e8d8…\` | 11-30 04:38 | BNB | Close Long | $556.3100 | 0.1500 |
+| \`0xd4c1f7e8d8…\` | 11-30 04:33 | BNB | Close Long | $555.5900 | 0.0600 |
+| \`0xd4c1f7e8d8…\` | 11-30 04:30 | BNB | Close Long | $555.2100 | 0.0500 |
+| \`0xd4c1f7e8d8…\` | 11-30 04:27 | BNB | Close Long | $555.8200 | 0.8900 |
+| \`0xd4c1f7e8d8…\` | 11-30 04:19 | BNB | Close Long | $556.2800 | 0.7400 |
+| \`0xd4c1f7e8d8…\` | 11-30 04:19 | BNB | Close Long | $556.5000 | 0.2000 |
 
 The public feed is not audited or guaranteed complete. No wallets are connected or controlled.
