@@ -1,6 +1,6 @@
 # Crypto research radar
 
-Updated 2026-12-02 15:49 UTC
+Updated 2026-12-02 18:30 UTC
 
 **RESEARCH ONLY — NO REAL TRADES OR AUTOMATIC MEME-COIN BUYS.**
 Signals are alerts, not predictions; a high FOMO score can mean extreme downside risk.
@@ -9,8 +9,8 @@ Signals are alerts, not predictions; a high FOMO score can mean extreme downside
 
 | Market | Alert | 15m move | Relative 5m volume | Last quote |
 |---|---|---:|---:|---:|
-| Binance BTC spot | NO_SIGNAL | -0.16% | 1.02x | $59,381.12 |
-| Hyperliquid BTC perpetual | NO_SIGNAL | -0.15% | 0.19x | $59,358.00 |
+| Binance BTC spot | NO_SIGNAL | -0.05% | 0.35x | $59,436.54 |
+| Hyperliquid BTC perpetual | NO_SIGNAL | -0.05% | 0.22x | $59,423.00 |
 
 ## Recently profiled token research candidates
 
