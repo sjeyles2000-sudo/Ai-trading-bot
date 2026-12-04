@@ -4,23 +4,23 @@
       "cash": 9963.622277017377,
       "day_start_equity": 9963.622277017377,
       "entry_price": 0.0,
-      "last_candle_ms": 1796342399999,
+      "last_candle_ms": 1796349599999,
       "paused": false,
       "stop_price": 0.0,
       "trades": 34,
       "units": 0.0,
-      "utc_day": "2026-12-03"
+      "utc_day": "2026-12-04"
     },
     "hyperliquid": {
       "cash": 9961.756986132517,
       "day_start_equity": 9961.756986132517,
       "entry_price": 0.0,
-      "last_candle_ms": 1796342399999,
+      "last_candle_ms": 1796349599999,
       "paused": false,
       "stop_price": 0.0,
       "trades": 36,
       "units": 0.0,
-      "utc_day": "2026-12-03"
+      "utc_day": "2026-12-04"
     }
   },
   "version": 1
