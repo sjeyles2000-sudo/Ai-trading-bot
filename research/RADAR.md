@@ -1,6 +1,6 @@
 # Crypto research radar
 
-Updated 2026-12-06 20:54 UTC
+Updated 2026-12-07 02:51 UTC
 
 **RESEARCH ONLY — NO REAL TRADES OR AUTOMATIC MEME-COIN BUYS.**
 Signals are alerts, not predictions; a high FOMO score can mean extreme downside risk.
@@ -9,8 +9,8 @@ Signals are alerts, not predictions; a high FOMO score can mean extreme downside
 
 | Market | Alert | 15m move | Relative 5m volume | Last quote |
 |---|---|---:|---:|---:|
-| Binance BTC spot | NO_SIGNAL | -0.15% | 1.02x | $46,718.65 |
-| Hyperliquid BTC perpetual | NO_SIGNAL | -0.16% | 0.65x | $46,712.00 |
+| Binance BTC spot | NO_SIGNAL | +0.47% | 0.94x | $47,161.78 |
+| Hyperliquid BTC perpetual | NO_SIGNAL | +0.49% | 0.48x | $47,151.00 |
 
 ## Recently profiled token research candidates
 
@@ -21,7 +21,7 @@ No position sizing or buy action is authorized for these tokens.
 
 | Chain | Symbol | Pair age | Liquidity (USD) | 24h volume (USD) | Address |
 |---|---|---:|---:|---:|---|
-| — | No candidates passing preliminary filters | — | — | — | — |
+| solana | LAURA | 2.1h | $147,427 | $1,841,803 | `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump` |
 
 ## Watched Hyperliquid wallets
 
