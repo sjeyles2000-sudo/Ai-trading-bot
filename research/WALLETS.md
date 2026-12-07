@@ -1,6 +1,6 @@
 # Public wallet research leaderboard
 
-Fetched: 2026-12-06 04:44 UTC
+Fetched: 2026-12-07 14:13 UTC
 
 **RESEARCH ONLY — NO REAL ORDERS, NO COPY TRADING.**
 
@@ -11,11 +11,11 @@ can invalidate apparent performance. ROI is a source-reported fraction.
 
 | Wallet | Account value USD | 30d PnL USD | 30d ROI | 30d volume USD |
 |---|---:|---:|---:|---:|
-| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $123,745,050 | $66,734,760 | 45.3% | $25,186,243,808 |
-| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $39,836,902 | $50,238,153 | 106.5% | $2,142,026,463 |
-| \`0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d\` | $41,619,132 | $36,129,525 | 74.7% | $2,193,494,391 |
-| \`0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00\` | $89,542,952 | $31,943,848 | 64.8% | $18,015,973,629 |
-| \`0xb695651daa495f59dd2725c6fe98322d8b51a92d\` | $16,668,764 | $30,412,248 | 88.7% | $174,936,277 |
+| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $113,694,832 | $61,225,538 | 43.0% | $25,068,789,600 |
+| \`0x45d26f28196d226497130c4bac709d808fed4029\` | $48,461,734 | $46,414,075 | 203.0% | $9,793,913 |
+| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $33,412,387 | $46,308,522 | 101.3% | $2,126,431,020 |
+| \`0xdf954bbe619273a56e0cfa90dad8382195dc7d72\` | $50,533,818 | $44,805,303 | 92.6% | $342,520,893 |
+| \`0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d\` | $36,446,607 | $32,868,688 | 70.7% | $2,154,612,881 |
 
 ## Recent public fills (last 24h)
 
@@ -23,29 +23,29 @@ Fills are **observations**, not authorized buy signals or evidence of profit.
 
 | Wallet | UTC | Coin | Fill direction | Price USD | Quantity |
 |---|---|---|---|---:|---:|
-| \`0x7fdafde5cf…\` | 12-06 04:43 | ZEC | Close Short | $816.3900 | 0.2300 |
-| \`0x7fdafde5cf…\` | 12-06 04:43 | xyz:SILVER | Open Long | $46.1550 | 3.0200 |
-| \`0x7fdafde5cf…\` | 12-06 04:43 | ETH | Close Short | $1,387.0000 | 9.0999 |
-| \`0x7fdafde5cf…\` | 12-06 04:43 | ETH | Close Short | $1,387.3000 | 6.0666 |
-| \`0x7fdafde5cf…\` | 12-06 04:42 | xyz:SILVER | Open Long | $46.1540 | 141.3600 |
-| \`0x7fdafde5cf…\` | 12-06 04:42 | ETH | Close Short | $1,387.2000 | 1.8016 |
-| \`0x7fdafde5cf…\` | 12-06 04:42 | ETH | Close Short | $1,389.6000 | 3.4247 |
-| \`0x7fdafde5cf…\` | 12-06 04:42 | ETH | Close Short | $1,389.6000 | 4.4881 |
-| \`0xfc27136e42…\` | 12-06 04:43 | xyz:SMSN | Close Long | $143.8300 | 9.3300 |
-| \`0xfc27136e42…\` | 12-06 04:42 | xyz:SMSN | Close Long | $143.7700 | 9.8500 |
-| \`0xfc27136e42…\` | 12-06 04:41 | xyz:SMSN | Close Long | $143.8000 | 8.1300 |
-| \`0xfc27136e42…\` | 12-06 04:40 | xyz:SMSN | Close Long | $143.8500 | 6.9260 |
-| \`0xfc27136e42…\` | 12-06 04:40 | xyz:SMSN | Close Long | $143.8700 | 8.6100 |
-| \`0xfc27136e42…\` | 12-06 04:35 | HYPE | Close Long | $61.2840 | 30.0000 |
-| \`0xfc27136e42…\` | 12-06 04:35 | HYPE | Close Long | $61.2780 | 30.0000 |
-| \`0xfc27136e42…\` | 12-06 04:35 | xyz:SMSN | Close Long | $143.9000 | 7.2200 |
-| \`0xecb63caa47…\` | 12-06 04:43 | xyz:SILVER | Close Long | $46.1500 | 0.2300 |
-| \`0xecb63caa47…\` | 12-06 04:43 | XPL | Close Short | $0.0239 | 1147.0000 |
-| \`0xecb63caa47…\` | 12-06 04:43 | XPL | Close Short | $0.0239 | 1147.0000 |
-| \`0xecb63caa47…\` | 12-06 04:43 | xyz:SILVER | Close Long | $46.1510 | 0.0600 |
-| \`0xecb63caa47…\` | 12-06 04:43 | XPL | Close Short | $0.0239 | 1153.0000 |
-| \`0xecb63caa47…\` | 12-06 04:43 | XPL | Close Short | $0.0239 | 1153.0000 |
-| \`0xecb63caa47…\` | 12-06 04:43 | @107 | Sell | $61.1510 | 0.8100 |
-| \`0xecb63caa47…\` | 12-06 04:43 | XPL | Close Short | $0.0239 | 1140.0000 |
+| \`0x7fdafde5cf…\` | 12-07 14:13 | ZEC | Close Short | $780.1400 | 2.1300 |
+| \`0x7fdafde5cf…\` | 12-07 14:13 | ZEC | Close Short | $780.4200 | 0.2000 |
+| \`0x7fdafde5cf…\` | 12-07 14:13 | ZEC | Close Short | $780.4200 | 0.0200 |
+| \`0x7fdafde5cf…\` | 12-07 14:13 | ZEC | Close Short | $780.2700 | 1.2300 |
+| \`0x7fdafde5cf…\` | 12-07 14:13 | BTC | Open Short | $46,664.0000 | 0.4164 |
+| \`0x7fdafde5cf…\` | 12-07 14:13 | DOGE | Close Short | $0.0490 | 6348.0000 |
+| \`0x7fdafde5cf…\` | 12-07 14:13 | BTC | Close Short | $46,676.0000 | 0.0205 |
+| \`0x7fdafde5cf…\` | 12-07 14:13 | BTC | Close Short | $46,676.0000 | 0.0104 |
+| \`0xdf954bbe61…\` | 12-07 14:12 | xyz:TSLA | Open Short | $373.0600 | 0.0300 |
+| \`0xdf954bbe61…\` | 12-07 14:12 | xyz:TSLA | Open Short | $373.0600 | 0.0300 |
+| \`0xdf954bbe61…\` | 12-07 14:12 | xyz:TSLA | Open Short | $373.0600 | 0.0200 |
+| \`0xdf954bbe61…\` | 12-07 14:12 | xyz:TSLA | Open Short | $373.0700 | 0.0100 |
+| \`0xdf954bbe61…\` | 12-07 14:09 | WLFI | Open Long | $0.0075 | 13580.0000 |
+| \`0xdf954bbe61…\` | 12-07 14:07 | xyz:AAPL | Close Long | $347.6700 | 1.1230 |
+| \`0xdf954bbe61…\` | 12-07 14:07 | xyz:AAPL | Close Long | $347.6700 | 0.2570 |
+| \`0xdf954bbe61…\` | 12-07 13:59 | xyz:SILVER | Close Long | $45.1280 | 0.2300 |
+| \`0xfc27136e42…\` | 12-07 14:13 | xyz:SKHX | Open Long | $921.7500 | 6.0000 |
+| \`0xfc27136e42…\` | 12-07 14:13 | xyz:SKHX | Open Long | $921.7500 | 6.0000 |
+| \`0xfc27136e42…\` | 12-07 14:13 | xyz:SKHX | Open Long | $921.7500 | 6.0000 |
+| \`0xfc27136e42…\` | 12-07 14:13 | xyz:SKHX | Open Long | $921.7500 | 6.0000 |
+| \`0xfc27136e42…\` | 12-07 14:13 | xyz:SOXL | Close Short | $34.1330 | 175.7800 |
+| \`0xfc27136e42…\` | 12-07 14:13 | xyz:SKHX | Open Long | $921.7000 | 5.0000 |
+| \`0xfc27136e42…\` | 12-07 14:13 | xyz:CBRS | Close Short | $101.9000 | 18.7900 |
+| \`0xfc27136e42…\` | 12-07 14:13 | xyz:SKHX | Open Long | $922.1000 | 5.0000 |
 
 The public feed is not audited or guaranteed complete. No wallets are connected or controlled.
