@@ -1,6 +1,6 @@
 # Public wallet research leaderboard
 
-Fetched: 2026-12-07 14:13 UTC
+Fetched: 2026-12-08 14:54 UTC
 
 **RESEARCH ONLY — NO REAL ORDERS, NO COPY TRADING.**
 
@@ -11,11 +11,11 @@ can invalidate apparent performance. ROI is a source-reported fraction.
 
 | Wallet | Account value USD | 30d PnL USD | 30d ROI | 30d volume USD |
 |---|---:|---:|---:|---:|
-| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $113,694,832 | $61,225,538 | 43.0% | $25,068,789,600 |
-| \`0x45d26f28196d226497130c4bac709d808fed4029\` | $48,461,734 | $46,414,075 | 203.0% | $9,793,913 |
-| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $33,412,387 | $46,308,522 | 101.3% | $2,126,431,020 |
-| \`0xdf954bbe619273a56e0cfa90dad8382195dc7d72\` | $50,533,818 | $44,805,303 | 92.6% | $342,520,893 |
-| \`0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d\` | $36,446,607 | $32,868,688 | 70.7% | $2,154,612,881 |
+| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $113,956,276 | $60,369,692 | 42.2% | $25,623,499,552 |
+| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $28,318,967 | $45,479,789 | 102.3% | $2,134,843,665 |
+| \`0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00\` | $80,951,577 | $28,341,791 | 59.5% | $18,630,922,593 |
+| \`0x15a4f009bb324a3fb9e36137136b201e3fe0dfdb\` | $26,161,234 | $24,080,618 | 59.7% | $239,431,436 |
+| \`0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0\` | $34,893,518 | $16,463,673 | 116.0% | $20,734,466 |
 
 ## Recent public fills (last 24h)
 
@@ -23,29 +23,21 @@ Fills are **observations**, not authorized buy signals or evidence of profit.
 
 | Wallet | UTC | Coin | Fill direction | Price USD | Quantity |
 |---|---|---|---|---:|---:|
-| \`0x7fdafde5cf…\` | 12-07 14:13 | ZEC | Close Short | $780.1400 | 2.1300 |
-| \`0x7fdafde5cf…\` | 12-07 14:13 | ZEC | Close Short | $780.4200 | 0.2000 |
-| \`0x7fdafde5cf…\` | 12-07 14:13 | ZEC | Close Short | $780.4200 | 0.0200 |
-| \`0x7fdafde5cf…\` | 12-07 14:13 | ZEC | Close Short | $780.2700 | 1.2300 |
-| \`0x7fdafde5cf…\` | 12-07 14:13 | BTC | Open Short | $46,664.0000 | 0.4164 |
-| \`0x7fdafde5cf…\` | 12-07 14:13 | DOGE | Close Short | $0.0490 | 6348.0000 |
-| \`0x7fdafde5cf…\` | 12-07 14:13 | BTC | Close Short | $46,676.0000 | 0.0205 |
-| \`0x7fdafde5cf…\` | 12-07 14:13 | BTC | Close Short | $46,676.0000 | 0.0104 |
-| \`0xdf954bbe61…\` | 12-07 14:12 | xyz:TSLA | Open Short | $373.0600 | 0.0300 |
-| \`0xdf954bbe61…\` | 12-07 14:12 | xyz:TSLA | Open Short | $373.0600 | 0.0300 |
-| \`0xdf954bbe61…\` | 12-07 14:12 | xyz:TSLA | Open Short | $373.0600 | 0.0200 |
-| \`0xdf954bbe61…\` | 12-07 14:12 | xyz:TSLA | Open Short | $373.0700 | 0.0100 |
-| \`0xdf954bbe61…\` | 12-07 14:09 | WLFI | Open Long | $0.0075 | 13580.0000 |
-| \`0xdf954bbe61…\` | 12-07 14:07 | xyz:AAPL | Close Long | $347.6700 | 1.1230 |
-| \`0xdf954bbe61…\` | 12-07 14:07 | xyz:AAPL | Close Long | $347.6700 | 0.2570 |
-| \`0xdf954bbe61…\` | 12-07 13:59 | xyz:SILVER | Close Long | $45.1280 | 0.2300 |
-| \`0xfc27136e42…\` | 12-07 14:13 | xyz:SKHX | Open Long | $921.7500 | 6.0000 |
-| \`0xfc27136e42…\` | 12-07 14:13 | xyz:SKHX | Open Long | $921.7500 | 6.0000 |
-| \`0xfc27136e42…\` | 12-07 14:13 | xyz:SKHX | Open Long | $921.7500 | 6.0000 |
-| \`0xfc27136e42…\` | 12-07 14:13 | xyz:SKHX | Open Long | $921.7500 | 6.0000 |
-| \`0xfc27136e42…\` | 12-07 14:13 | xyz:SOXL | Close Short | $34.1330 | 175.7800 |
-| \`0xfc27136e42…\` | 12-07 14:13 | xyz:SKHX | Open Long | $921.7000 | 5.0000 |
-| \`0xfc27136e42…\` | 12-07 14:13 | xyz:CBRS | Close Short | $101.9000 | 18.7900 |
-| \`0xfc27136e42…\` | 12-07 14:13 | xyz:SKHX | Open Long | $922.1000 | 5.0000 |
+| \`0x7fdafde5cf…\` | 12-08 14:54 | xyz:SNDK | Close Long | $90.3330 | 6.6060 |
+| \`0x7fdafde5cf…\` | 12-08 14:54 | ZEC | Close Short | $737.7000 | 0.6700 |
+| \`0x7fdafde5cf…\` | 12-08 14:54 | ZEC | Close Short | $737.7000 | 0.1900 |
+| \`0x7fdafde5cf…\` | 12-08 14:54 | ZEC | Close Short | $737.7000 | 0.3600 |
+| \`0x7fdafde5cf…\` | 12-08 14:54 | xyz:ANT | Open Long | $112.4700 | 8.6700 |
+| \`0x7fdafde5cf…\` | 12-08 14:54 | xyz:CL | Open Long | $81.7440 | 5.1160 |
+| \`0x7fdafde5cf…\` | 12-08 14:54 | xyz:CL | Open Long | $81.7440 | 0.4560 |
+| \`0x7fdafde5cf…\` | 12-08 14:54 | xyz:CRCL | Open Short | $46.1950 | 1.9660 |
+| \`0xecb63caa47…\` | 12-08 14:54 | AIXBT | Open Short | $0.0104 | 1651.0000 |
+| \`0xecb63caa47…\` | 12-08 14:54 | LDO | Close Short | $0.1922 | 1951.9000 |
+| \`0xecb63caa47…\` | 12-08 14:54 | LIT | Close Short | $1.8019 | 12.0000 |
+| \`0xecb63caa47…\` | 12-08 14:54 | LIT | Close Short | $1.8029 | 11.0000 |
+| \`0xecb63caa47…\` | 12-08 14:54 | PENGU | Close Short | $0.0033 | 3305.0000 |
+| \`0xecb63caa47…\` | 12-08 14:54 | xyz:ANT | Close Short | $112.4800 | 4.2800 |
+| \`0xecb63caa47…\` | 12-08 14:54 | xyz:ANT | Close Short | $112.4800 | 23.0300 |
+| \`0xecb63caa47…\` | 12-08 14:54 | xyz:ANT | Close Short | $112.4800 | 23.7600 |
 
 The public feed is not audited or guaranteed complete. No wallets are connected or controlled.
