@@ -1,6 +1,6 @@
 # Public wallet research leaderboard
 
-Fetched: 2026-12-10 18:56 UTC
+Fetched: 2026-12-11 20:06 UTC
 
 **RESEARCH ONLY — NO REAL ORDERS, NO COPY TRADING.**
 
@@ -11,11 +11,11 @@ can invalidate apparent performance. ROI is a source-reported fraction.
 
 | Wallet | Account value USD | 30d PnL USD | 30d ROI | 30d volume USD |
 |---|---:|---:|---:|---:|
-| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $111,890,391 | $53,644,901 | 38.1% | $26,237,976,192 |
-| \`0xdf954bbe619273a56e0cfa90dad8382195dc7d72\` | $50,580,452 | $39,647,734 | 80.4% | $372,115,037 |
-| \`0x45d26f28196d226497130c4bac709d808fed4029\` | $47,105,471 | $39,397,858 | 209.0% | $9,793,913 |
-| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $25,901,719 | $39,157,344 | 133.9% | $2,128,046,191 |
-| \`0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d\` | $28,773,812 | $29,073,264 | 61.2% | $2,186,886,268 |
+| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $112,625,538 | $51,337,100 | 36.9% | $26,303,116,575 |
+| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $24,345,529 | $39,209,251 | 147.8% | $2,159,911,771 |
+| \`0x45d26f28196d226497130c4bac709d808fed4029\` | $50,091,258 | $38,209,690 | 163.6% | $9,793,913 |
+| \`0xdf954bbe619273a56e0cfa90dad8382195dc7d72\` | $51,770,542 | $37,874,585 | 71.5% | $367,010,134 |
+| \`0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00\` | $82,949,424 | $27,544,857 | 57.7% | $18,739,879,363 |
 
 ## Recent public fills (last 24h)
 
@@ -23,29 +23,29 @@ Fills are **observations**, not authorized buy signals or evidence of profit.
 
 | Wallet | UTC | Coin | Fill direction | Price USD | Quantity |
 |---|---|---|---|---:|---:|
-| \`0xdf954bbe61…\` | 12-10 18:55 | xyz:NVDA | Close Short | $127.1300 | 0.0800 |
-| \`0xdf954bbe61…\` | 12-10 18:55 | xyz:NVDA | Close Short | $127.1300 | 0.0020 |
-| \`0xdf954bbe61…\` | 12-10 18:55 | xyz:NVDA | Close Short | $127.1200 | 0.0780 |
-| \`0xdf954bbe61…\` | 12-10 18:55 | xyz:NVDA | Close Short | $127.1200 | 0.0800 |
-| \`0xdf954bbe61…\` | 12-10 18:55 | xyz:NVDA | Open Short | $126.8600 | 0.0800 |
-| \`0xdf954bbe61…\` | 12-10 18:55 | xyz:NVDA | Open Short | $126.8500 | 0.0800 |
-| \`0xdf954bbe61…\` | 12-10 18:55 | xyz:NVDA | Open Short | $126.8500 | 0.0800 |
-| \`0xdf954bbe61…\` | 12-10 18:55 | xyz:SP500 | Close Short | $7,077.1000 | 0.1350 |
-| \`0x7fdafde5cf…\` | 12-10 18:55 | xyz:SPCX | Open Long | $138.2500 | 32.1500 |
-| \`0x7fdafde5cf…\` | 12-10 18:55 | xyz:SPCX | Open Long | $138.2500 | 1.3900 |
-| \`0x7fdafde5cf…\` | 12-10 18:55 | xyz:SNDK | Close Short | $86.4050 | 2.4480 |
-| \`0x7fdafde5cf…\` | 12-10 18:55 | xyz:SNDK | Close Short | $86.4050 | 2.4480 |
-| \`0x7fdafde5cf…\` | 12-10 18:55 | xyz:SNDK | Close Short | $86.4050 | 2.4480 |
-| \`0x7fdafde5cf…\` | 12-10 18:55 | xyz:SPCX | Open Long | $138.2500 | 1.6000 |
-| \`0x7fdafde5cf…\` | 12-10 18:55 | xyz:ANT | Open Long | $116.7200 | 0.0100 |
-| \`0x7fdafde5cf…\` | 12-10 18:55 | xyz:ANT | Open Long | $116.7200 | 30.8400 |
-| \`0xfc27136e42…\` | 12-10 18:54 | xyz:NATGAS | Close Long | $3.5175 | 364.4000 |
-| \`0xfc27136e42…\` | 12-10 18:49 | xyz:NATGAS | Close Long | $3.5133 | 400.0000 |
-| \`0xfc27136e42…\` | 12-10 18:46 | xyz:NATGAS | Close Long | $3.5106 | 627.3000 |
-| \`0xfc27136e42…\` | 12-10 18:46 | xyz:NATGAS | Close Long | $3.5106 | 414.3000 |
-| \`0xfc27136e42…\` | 12-10 18:46 | xyz:NATGAS | Close Long | $3.5106 | 442.2000 |
-| \`0xfc27136e42…\` | 12-10 18:46 | xyz:NATGAS | Close Long | $3.5106 | 14.5000 |
-| \`0xfc27136e42…\` | 12-10 18:46 | xyz:NATGAS | Close Long | $3.5106 | 136.0000 |
-| \`0xfc27136e42…\` | 12-10 18:46 | xyz:NATGAS | Close Long | $3.5106 | 150.5000 |
+| \`0x7fdafde5cf…\` | 12-11 20:06 | xyz:MU | Close Short | $754.9900 | 0.9230 |
+| \`0x7fdafde5cf…\` | 12-11 20:06 | xyz:MU | Close Short | $754.9900 | 1.0500 |
+| \`0x7fdafde5cf…\` | 12-11 20:06 | ZEC | Open Long | $700.0800 | 0.5700 |
+| \`0x7fdafde5cf…\` | 12-11 20:06 | ZEC | Open Long | $700.0800 | 0.1700 |
+| \`0x7fdafde5cf…\` | 12-11 20:06 | ZEC | Open Long | $700.0300 | 1.8700 |
+| \`0x7fdafde5cf…\` | 12-11 20:06 | xyz:DRAM | Open Long | $40.1820 | 41.6000 |
+| \`0x7fdafde5cf…\` | 12-11 20:06 | xyz:DRAM | Open Long | $40.1820 | 17.8000 |
+| \`0x7fdafde5cf…\` | 12-11 20:06 | xyz:DRAM | Open Long | $40.1820 | 3.0000 |
+| \`0xdf954bbe61…\` | 12-11 20:06 | WIF | Close Long | $0.1146 | 50.0000 |
+| \`0xdf954bbe61…\` | 12-11 20:06 | WIF | Close Long | $0.1146 | 168.0000 |
+| \`0xdf954bbe61…\` | 12-11 20:05 | XRP | Open Long | $0.7669 | 54.0000 |
+| \`0xdf954bbe61…\` | 12-11 20:05 | CC | Open Short | $0.0689 | 363.0000 |
+| \`0xdf954bbe61…\` | 12-11 20:04 | XRP | Open Long | $0.7665 | 24.0000 |
+| \`0xdf954bbe61…\` | 12-11 20:04 | xyz:SPCX | Open Short | $140.6200 | 0.0800 |
+| \`0xdf954bbe61…\` | 12-11 20:04 | xyz:SPCX | Open Short | $140.6200 | 0.0800 |
+| \`0xdf954bbe61…\` | 12-11 20:04 | xyz:SPCX | Open Short | $140.6200 | 0.0800 |
+| \`0xecb63caa47…\` | 12-11 20:06 | @107 | Sell | $58.8950 | 5.2000 |
+| \`0xecb63caa47…\` | 12-11 20:06 | @107 | Sell | $58.8950 | 0.2000 |
+| \`0xecb63caa47…\` | 12-11 20:06 | BTC | Close Short | $46,596.0000 | 0.0082 |
+| \`0xecb63caa47…\` | 12-11 20:06 | ZEC | Close Short | $699.7600 | 6.4800 |
+| \`0xecb63caa47…\` | 12-11 20:06 | BTC | Close Short | $46,596.0000 | 0.1602 |
+| \`0xecb63caa47…\` | 12-11 20:06 | xyz:BRENTOIL | Close Long | $82.8430 | 12.4800 |
+| \`0xecb63caa47…\` | 12-11 20:06 | xyz:BRENTOIL | Close Long | $82.8400 | 14.0300 |
+| \`0xecb63caa47…\` | 12-11 20:06 | BTC | Close Short | $46,596.0000 | 0.3979 |
 
 The public feed is not audited or guaranteed complete. No wallets are connected or controlled.
