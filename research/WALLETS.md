@@ -1,6 +1,6 @@
 # Public wallet research leaderboard
 
-Fetched: 2026-12-11 20:06 UTC
+Fetched: 2026-12-12 18:56 UTC
 
 **RESEARCH ONLY — NO REAL ORDERS, NO COPY TRADING.**
 
@@ -11,11 +11,11 @@ can invalidate apparent performance. ROI is a source-reported fraction.
 
 | Wallet | Account value USD | 30d PnL USD | 30d ROI | 30d volume USD |
 |---|---:|---:|---:|---:|
-| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $112,625,538 | $51,337,100 | 36.9% | $26,303,116,575 |
-| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $24,345,529 | $39,209,251 | 147.8% | $2,159,911,771 |
-| \`0x45d26f28196d226497130c4bac709d808fed4029\` | $50,091,258 | $38,209,690 | 163.6% | $9,793,913 |
-| \`0xdf954bbe619273a56e0cfa90dad8382195dc7d72\` | $51,770,542 | $37,874,585 | 71.5% | $367,010,134 |
-| \`0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00\` | $82,949,424 | $27,544,857 | 57.7% | $18,739,879,363 |
+| \`0x5d2822d7cf7f3aeefa3b92826645b5838b75caca\` | $21,747,989 | $7,247,990 | 50.0% | $72,463,880 |
+| \`0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3\` | $32,675,352 | $7,089,898 | 31.2% | $21,054,429,131 |
+| \`0x88560b720239179d7f3f9e49ca934a4861593d7f\` | $32,246,590 | $7,034,295 | 158.0% | $5,205,312 |
+| \`0x7839e2f2c375dd2935193f2736167514efff9916\` | $16,241,529 | $5,612,613 | 35.0% | $35,088,714,487 |
+| \`0x519c721de735f7c9e6146d167852e60d60496a47\` | $25,833,239 | $5,548,431 | 63.2% | $157,363,445 |
 
 ## Recent public fills (last 24h)
 
@@ -23,29 +23,13 @@ Fills are **observations**, not authorized buy signals or evidence of profit.
 
 | Wallet | UTC | Coin | Fill direction | Price USD | Quantity |
 |---|---|---|---|---:|---:|
-| \`0x7fdafde5cf…\` | 12-11 20:06 | xyz:MU | Close Short | $754.9900 | 0.9230 |
-| \`0x7fdafde5cf…\` | 12-11 20:06 | xyz:MU | Close Short | $754.9900 | 1.0500 |
-| \`0x7fdafde5cf…\` | 12-11 20:06 | ZEC | Open Long | $700.0800 | 0.5700 |
-| \`0x7fdafde5cf…\` | 12-11 20:06 | ZEC | Open Long | $700.0800 | 0.1700 |
-| \`0x7fdafde5cf…\` | 12-11 20:06 | ZEC | Open Long | $700.0300 | 1.8700 |
-| \`0x7fdafde5cf…\` | 12-11 20:06 | xyz:DRAM | Open Long | $40.1820 | 41.6000 |
-| \`0x7fdafde5cf…\` | 12-11 20:06 | xyz:DRAM | Open Long | $40.1820 | 17.8000 |
-| \`0x7fdafde5cf…\` | 12-11 20:06 | xyz:DRAM | Open Long | $40.1820 | 3.0000 |
-| \`0xdf954bbe61…\` | 12-11 20:06 | WIF | Close Long | $0.1146 | 50.0000 |
-| \`0xdf954bbe61…\` | 12-11 20:06 | WIF | Close Long | $0.1146 | 168.0000 |
-| \`0xdf954bbe61…\` | 12-11 20:05 | XRP | Open Long | $0.7669 | 54.0000 |
-| \`0xdf954bbe61…\` | 12-11 20:05 | CC | Open Short | $0.0689 | 363.0000 |
-| \`0xdf954bbe61…\` | 12-11 20:04 | XRP | Open Long | $0.7665 | 24.0000 |
-| \`0xdf954bbe61…\` | 12-11 20:04 | xyz:SPCX | Open Short | $140.6200 | 0.0800 |
-| \`0xdf954bbe61…\` | 12-11 20:04 | xyz:SPCX | Open Short | $140.6200 | 0.0800 |
-| \`0xdf954bbe61…\` | 12-11 20:04 | xyz:SPCX | Open Short | $140.6200 | 0.0800 |
-| \`0xecb63caa47…\` | 12-11 20:06 | @107 | Sell | $58.8950 | 5.2000 |
-| \`0xecb63caa47…\` | 12-11 20:06 | @107 | Sell | $58.8950 | 0.2000 |
-| \`0xecb63caa47…\` | 12-11 20:06 | BTC | Close Short | $46,596.0000 | 0.0082 |
-| \`0xecb63caa47…\` | 12-11 20:06 | ZEC | Close Short | $699.7600 | 6.4800 |
-| \`0xecb63caa47…\` | 12-11 20:06 | BTC | Close Short | $46,596.0000 | 0.1602 |
-| \`0xecb63caa47…\` | 12-11 20:06 | xyz:BRENTOIL | Close Long | $82.8430 | 12.4800 |
-| \`0xecb63caa47…\` | 12-11 20:06 | xyz:BRENTOIL | Close Long | $82.8400 | 14.0300 |
-| \`0xecb63caa47…\` | 12-11 20:06 | BTC | Close Short | $46,596.0000 | 0.3979 |
+| \`0xc926ddba8b…\` | 12-12 18:56 | ENA | Close Long | $0.0967 | 3958.0000 |
+| \`0xc926ddba8b…\` | 12-12 18:56 | ENA | Close Long | $0.0967 | 250.0000 |
+| \`0xc926ddba8b…\` | 12-12 18:55 | ENA | Close Long | $0.0966 | 250.0000 |
+| \`0xc926ddba8b…\` | 12-12 18:55 | ENA | Close Long | $0.0966 | 113.0000 |
+| \`0xc926ddba8b…\` | 12-12 18:55 | ENA | Close Long | $0.0966 | 250.0000 |
+| \`0xc926ddba8b…\` | 12-12 18:54 | ENA | Close Long | $0.0966 | 2735.0000 |
+| \`0xc926ddba8b…\` | 12-12 18:54 | ENA | Close Long | $0.0966 | 250.0000 |
+| \`0xc926ddba8b…\` | 12-12 18:53 | ENA | Close Long | $0.0965 | 250.0000 |
 
 The public feed is not audited or guaranteed complete. No wallets are connected or controlled.
