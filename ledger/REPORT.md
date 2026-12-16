@@ -2,12 +2,12 @@
 
 **VIRTUAL FUNDS ONLY — NO REAL ORDERS.**
 
-Updated UTC: 2026-12-15 03:47
+Updated UTC: 2026-12-16 00:30
 
 | Market | Paper balance (USD) | Change from $10k | Virtual BTC | Simulated transactions | Latest candle UTC |
 |---|---:|---:|---:|---:|---|
-| Binance BTC/USDT spot | $9,974.38 | -0.26% | 0.000000 | 46 | 2026-12-15T02:59:59Z |
-| Hyperliquid BTC perpetual | $9,972.28 | -0.28% | 0.000000 | 48 | 2026-12-15T02:59:59Z |
+| Binance BTC/USDT spot | $9,969.90 | -0.30% | 0.000000 | 48 | 2026-12-15T23:59:59Z |
+| Hyperliquid BTC perpetual | $9,967.80 | -0.32% | 0.000000 | 50 | 2026-12-15T23:59:59Z |
 
 Trade log: [trades.csv](trades.csv) · Equity history: [equity.csv](equity.csv)
 
