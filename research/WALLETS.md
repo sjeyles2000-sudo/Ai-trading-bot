@@ -1,6 +1,6 @@
 # Public wallet research leaderboard
 
-Fetched: 2026-12-15 23:50 UTC
+Fetched: 2026-12-16 14:52 UTC
 
 **RESEARCH ONLY — NO REAL ORDERS, NO COPY TRADING.**
 
@@ -11,11 +11,11 @@ can invalidate apparent performance. ROI is a source-reported fraction.
 
 | Wallet | Account value USD | 30d PnL USD | 30d ROI | 30d volume USD |
 |---|---:|---:|---:|---:|
-| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $108,692,261 | $41,101,077 | 22.9% | $25,022,377,876 |
-| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $35,843,826 | $36,679,342 | 125.7% | $2,030,894,964 |
-| \`0x45d26f28196d226497130c4bac709d808fed4029\` | $51,004,205 | $24,625,291 | 137.1% | $9,268,863 |
-| \`0x218a65e21eddeece7a9df38c6bbdd89f692b7da2\` | $13,327,999 | $18,000,468 | 153.6% | $18,369,107 |
-| \`0x0b8aa35c28b7c6ab18f11dc168f437a8a69fd4f8\` | $34,055,037 | $17,853,061 | 88.6% | $719,535,572 |
+| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $109,787,555 | $43,734,486 | 31.1% | $25,103,645,033 |
+| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $35,027,538 | $38,895,440 | 133.3% | $2,052,399,280 |
+| \`0xdf954bbe619273a56e0cfa90dad8382195dc7d72\` | $56,365,401 | $30,276,606 | 52.1% | $356,313,302 |
+| \`0x45d26f28196d226497130c4bac709d808fed4029\` | $52,330,596 | $25,971,104 | 144.6% | $9,268,863 |
+| \`0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00\` | $79,468,211 | $24,152,977 | 47.7% | $17,583,414,424 |
 
 ## Recent public fills (last 24h)
 
@@ -23,13 +23,29 @@ Fills are **observations**, not authorized buy signals or evidence of profit.
 
 | Wallet | UTC | Coin | Fill direction | Price USD | Quantity |
 |---|---|---|---|---:|---:|
-| \`0x7fdafde5cf…\` | 12-15 23:50 | ZEC | Open Long | $617.2000 | 0.4900 |
-| \`0x7fdafde5cf…\` | 12-15 23:50 | xyz:SKHX | Close Short | $833.7100 | 0.6080 |
-| \`0x7fdafde5cf…\` | 12-15 23:50 | xyz:SKHX | Close Short | $833.7100 | 0.1650 |
-| \`0x7fdafde5cf…\` | 12-15 23:50 | xyz:SKHX | Close Short | $833.7100 | 0.3740 |
-| \`0x7fdafde5cf…\` | 12-15 23:50 | xyz:SKHX | Close Short | $834.2500 | 4.6260 |
-| \`0x7fdafde5cf…\` | 12-15 23:49 | ZEC | Open Long | $617.6200 | 2.4200 |
-| \`0x7fdafde5cf…\` | 12-15 23:49 | ZEC | Open Long | $619.2200 | 0.2200 |
-| \`0x7fdafde5cf…\` | 12-15 23:48 | ZEC | Open Long | $618.6000 | 0.9900 |
+| \`0x7fdafde5cf…\` | 12-16 14:52 | ZEC | Open Long | $604.3200 | 0.4100 |
+| \`0x7fdafde5cf…\` | 12-16 14:52 | ZEC | Open Long | $604.3200 | 0.7600 |
+| \`0x7fdafde5cf…\` | 12-16 14:52 | xyz:SKHY | Open Long | $124.0500 | 8.0100 |
+| \`0x7fdafde5cf…\` | 12-16 14:52 | xyz:SKHY | Open Long | $124.0400 | 31.9900 |
+| \`0x7fdafde5cf…\` | 12-16 14:52 | xyz:NVDA | Open Short | $122.0100 | 8.2020 |
+| \`0x7fdafde5cf…\` | 12-16 14:52 | xyz:NVDA | Open Short | $122.0100 | 3.7420 |
+| \`0x7fdafde5cf…\` | 12-16 14:52 | xyz:NVDA | Open Short | $122.0100 | 4.4680 |
+| \`0x7fdafde5cf…\` | 12-16 14:52 | xyz:MU | Open Short | $782.6900 | 0.6900 |
+| \`0xdf954bbe61…\` | 12-16 14:52 | xyz:INTC | Open Long | $53.0340 | 0.1900 |
+| \`0xdf954bbe61…\` | 12-16 14:52 | xyz:INTC | Open Long | $53.0340 | 0.1900 |
+| \`0xdf954bbe61…\` | 12-16 14:52 | xyz:INTC | Open Long | $53.0340 | 0.1900 |
+| \`0xdf954bbe61…\` | 12-16 14:52 | xyz:INTC | Open Long | $53.0340 | 0.1900 |
+| \`0xdf954bbe61…\` | 12-16 14:52 | xyz:MU | Open Short | $782.6900 | 0.0930 |
+| \`0xdf954bbe61…\` | 12-16 14:52 | xyz:AAPL | Close Long | $324.8400 | 0.0400 |
+| \`0xdf954bbe61…\` | 12-16 14:52 | xyz:AAPL | Close Long | $324.8300 | 0.0400 |
+| \`0xdf954bbe61…\` | 12-16 14:52 | xyz:MU | Open Short | $782.6900 | 0.0370 |
+| \`0xecb63caa47…\` | 12-16 14:52 | xyz:XYZ100 | Open Short | $25,922.0000 | 0.7760 |
+| \`0xecb63caa47…\` | 12-16 14:52 | XRP | Open Short | $0.7273 | 45.0000 |
+| \`0xecb63caa47…\` | 12-16 14:52 | @162 | Sell | $0.0595 | 2014.3000 |
+| \`0xecb63caa47…\` | 12-16 14:52 | xyz:CRWV | Close Long | $44.3100 | 7.5200 |
+| \`0xecb63caa47…\` | 12-16 14:52 | xyz:CRWV | Close Long | $44.3100 | 15.6900 |
+| \`0xecb63caa47…\` | 12-16 14:52 | xyz:ORCL | Close Long | $113.1400 | 5.4460 |
+| \`0xecb63caa47…\` | 12-16 14:52 | xyz:ORCL | Open Long | $113.1400 | 30.1030 |
+| \`0xecb63caa47…\` | 12-16 14:52 | xyz:MSTR | Open Long | $53.9480 | 111.2050 |
 
 The public feed is not audited or guaranteed complete. No wallets are connected or controlled.
