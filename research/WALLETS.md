@@ -1,6 +1,6 @@
 # Public wallet research leaderboard
 
-Fetched: 2026-12-17 10:33 UTC
+Fetched: 2026-12-18 10:03 UTC
 
 **RESEARCH ONLY — NO REAL ORDERS, NO COPY TRADING.**
 
@@ -11,11 +11,11 @@ can invalidate apparent performance. ROI is a source-reported fraction.
 
 | Wallet | Account value USD | 30d PnL USD | 30d ROI | 30d volume USD |
 |---|---:|---:|---:|---:|
-| \`0x856c35038594767646266bc7fd68dc26480e910d\` | $57,655,998 | $12,772,920 | 30.9% | $2,072,928,308 |
-| \`0xaeaab54bbf65bfd6efed7d2eb68372298e3c2416\` | $18,008,036 | $8,349,129 | 41.9% | $782,442,102 |
-| \`0x519c721de735f7c9e6146d167852e60d60496a47\` | $27,995,396 | $7,527,824 | 84.0% | $159,597,205 |
-| \`0x4ba3979955f52158c0e4e3378b18985475182ce2\` | $27,413,454 | $7,027,586 | 206.6% | $58,666,025 |
-| \`0xc8b527864ef2ad6dc49de7e99943a3a76ad48891\` | $21,542,522 | $6,799,224 | 46.1% | $523,295,487 |
+| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $38,088,300 | $37,329,363 | 131.2% | $2,009,879,431 |
+| \`0x45d26f28196d226497130c4bac709d808fed4029\` | $50,143,209 | $24,259,106 | 139.5% | $9,268,863 |
+| \`0x218a65e21eddeece7a9df38c6bbdd89f692b7da2\` | $11,097,457 | $19,380,763 | 196.7% | $16,567,849 |
+| \`0xb695651daa495f59dd2725c6fe98322d8b51a92d\` | $16,911,498 | $15,573,293 | 49.2% | $140,506,194 |
+| \`0xca4903c207a0df58bf37d4bc8bbc5210726f53c8\` | $20,348,668 | $14,638,129 | 105.0% | $117,353,963 |
 
 ## Recent public fills (last 24h)
 
@@ -23,21 +23,29 @@ Fills are **observations**, not authorized buy signals or evidence of profit.
 
 | Wallet | UTC | Coin | Fill direction | Price USD | Quantity |
 |---|---|---|---|---:|---:|
-| \`0x856c350385…\` | 12-17 09:29 | ENA | Close Short | $0.1105 | 2956.0000 |
-| \`0x856c350385…\` | 12-17 09:14 | ENA | Close Short | $0.1102 | 7257.0000 |
-| \`0x856c350385…\` | 12-17 09:14 | ENA | Close Short | $0.1102 | 7258.0000 |
-| \`0x856c350385…\` | 12-17 09:13 | ENA | Close Short | $0.1103 | 7256.0000 |
-| \`0x856c350385…\` | 12-17 09:13 | ENA | Close Short | $0.1102 | 181.0000 |
-| \`0x856c350385…\` | 12-17 09:12 | ENA | Close Short | $0.1102 | 7258.0000 |
-| \`0x856c350385…\` | 12-17 08:10 | ENA | Close Short | $0.1076 | 4461.0000 |
-| \`0x856c350385…\` | 12-17 08:10 | ENA | Close Short | $0.1076 | 2974.0000 |
-| \`0xc8b527864e…\` | 12-16 19:51 | xyz:NVDA | Open Long | $123.1000 | 1813.6030 |
-| \`0xc8b527864e…\` | 12-16 19:51 | xyz:NVDA | Open Long | $123.1000 | 60.8290 |
-| \`0xc8b527864e…\` | 12-16 19:51 | xyz:NVDA | Open Long | $123.1000 | 2.5790 |
-| \`0xc8b527864e…\` | 12-16 19:51 | xyz:NVDA | Open Long | $123.1000 | 121.8470 |
-| \`0xc8b527864e…\` | 12-16 19:51 | xyz:NVDA | Open Long | $123.1000 | 281.1020 |
-| \`0xc8b527864e…\` | 12-16 19:51 | xyz:NVDA | Open Long | $123.1000 | 1094.0000 |
-| \`0xc8b527864e…\` | 12-16 19:51 | xyz:NVDA | Open Long | $123.1000 | 580.6020 |
-| \`0xc8b527864e…\` | 12-16 19:51 | xyz:NVDA | Open Long | $123.1000 | 4.4680 |
+| \`0x7fdafde5cf…\` | 12-18 10:03 | xyz:SPCX | Open Long | $151.9600 | 3.6800 |
+| \`0x7fdafde5cf…\` | 12-18 10:03 | xyz:SKHX | Open Long | $915.0600 | 0.1090 |
+| \`0x7fdafde5cf…\` | 12-18 10:03 | xyz:SKHX | Open Long | $915.3400 | 2.0000 |
+| \`0x7fdafde5cf…\` | 12-18 10:02 | xyz:SKHX | Close Long | $915.3500 | 0.9300 |
+| \`0x7fdafde5cf…\` | 12-18 10:02 | xyz:SKHX | Close Long | $915.1300 | 0.9570 |
+| \`0x7fdafde5cf…\` | 12-18 10:02 | xyz:SKHX | Close Long | $915.1300 | 0.2890 |
+| \`0x7fdafde5cf…\` | 12-18 10:02 | xyz:SKHX | Close Long | $915.1300 | 1.3490 |
+| \`0x7fdafde5cf…\` | 12-18 10:02 | xyz:SKHX | Close Long | $915.1300 | 0.2300 |
+| \`0xb695651daa…\` | 12-18 06:35 | xyz:ANT | Open Long | $138.1400 | 0.3200 |
+| \`0xb695651daa…\` | 12-18 06:35 | xyz:ANT | Close Long | $138.1500 | 0.3200 |
+| \`0xb695651daa…\` | 12-18 06:35 | xyz:ANT | Close Long | $138.1500 | 0.3200 |
+| \`0xb695651daa…\` | 12-18 06:35 | xyz:ANT | Open Long | $138.1400 | 0.3200 |
+| \`0xb695651daa…\` | 12-18 06:35 | xyz:ANT | Open Long | $138.1600 | 1.6700 |
+| \`0xb695651daa…\` | 12-18 06:34 | xyz:ANT | Open Long | $138.0900 | 0.0900 |
+| \`0xb695651daa…\` | 12-18 06:34 | xyz:ANT | Open Long | $138.0700 | 0.2800 |
+| \`0xb695651daa…\` | 12-18 06:34 | xyz:ANT | Open Long | $138.0700 | 2.6100 |
+| \`0xca4903c207…\` | 12-18 10:00 | BTC | Close Short | $44,263.0000 | 0.1130 |
+| \`0xca4903c207…\` | 12-18 10:00 | ETH | Close Short | $1,425.0000 | 1.7544 |
+| \`0xca4903c207…\` | 12-18 10:00 | BTC | Close Short | $44,275.0000 | 0.1129 |
+| \`0xca4903c207…\` | 12-18 10:00 | BTC | Close Short | $44,284.0000 | 0.1129 |
+| \`0xca4903c207…\` | 12-18 10:00 | BTC | Close Short | $44,297.0000 | 0.1129 |
+| \`0xca4903c207…\` | 12-18 09:59 | BTC | Close Short | $44,400.0000 | 0.1126 |
+| \`0xca4903c207…\` | 12-18 09:57 | BTC | Close Short | $44,401.0000 | 0.1126 |
+| \`0xca4903c207…\` | 12-18 09:56 | BTC | Close Short | $44,429.0000 | 0.0059 |
 
 The public feed is not audited or guaranteed complete. No wallets are connected or controlled.
