@@ -1,6 +1,6 @@
 # Public wallet research leaderboard
 
-Fetched: 2026-12-19 09:38 UTC
+Fetched: 2026-12-20 09:45 UTC
 
 **RESEARCH ONLY — NO REAL ORDERS, NO COPY TRADING.**
 
@@ -11,11 +11,11 @@ can invalidate apparent performance. ROI is a source-reported fraction.
 
 | Wallet | Account value USD | 30d PnL USD | 30d ROI | 30d volume USD |
 |---|---:|---:|---:|---:|
-| \`0xb695651daa495f59dd2725c6fe98322d8b51a92d\` | $17,032,544 | $14,485,764 | 43.4% | $139,040,791 |
-| \`0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae\` | $38,455,620 | $10,563,348 | 24.2% | $918,705,048 |
-| \`0xc8b527864ef2ad6dc49de7e99943a3a76ad48891\` | $24,126,850 | $9,384,616 | 63.7% | $529,480,778 |
-| \`0x6910c590d8503a1f3ef5ea9b64a5d7c7f3b5feda\` | $15,109,433 | $8,593,281 | 131.9% | $11,036,345 |
-| \`0x9a80d88c21be60e870d07d852390e92d09223cf2\` | $27,636,209 | $8,146,608 | 41.8% | $10,262,686 |
+| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $36,422,787 | $28,482,585 | 84.2% | $1,977,375,740 |
+| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $101,993,415 | $26,016,441 | 18.9% | $24,395,190,697 |
+| \`0x218a65e21eddeece7a9df38c6bbdd89f692b7da2\` | $11,402,099 | $14,444,159 | 130.8% | $16,567,849 |
+| \`0x856c35038594767646266bc7fd68dc26480e910d\` | $57,447,304 | $11,338,235 | 26.9% | $1,898,538,558 |
+| \`0xff4cd3826ecee12acd4329aada4a2d3419fc463c\` | $46,196,026 | $7,206,070 | 19.5% | $20,326,768,435 |
 
 ## Recent public fills (last 24h)
 
@@ -23,29 +23,21 @@ Fills are **observations**, not authorized buy signals or evidence of profit.
 
 | Wallet | UTC | Coin | Fill direction | Price USD | Quantity |
 |---|---|---|---|---:|---:|
-| \`0xb695651daa…\` | 12-19 08:53 | XRP | Close Long | $0.7939 | 2721.0000 |
-| \`0xb695651daa…\` | 12-19 08:53 | XRP | Close Long | $0.7939 | 147.0000 |
-| \`0xb695651daa…\` | 12-19 08:53 | XRP | Close Long | $0.7939 | 2868.0000 |
-| \`0xb695651daa…\` | 12-19 08:53 | XRP | Close Long | $0.7943 | 2879.0000 |
-| \`0xb695651daa…\` | 12-19 08:53 | XRP | Close Long | $0.7942 | 2379.0000 |
-| \`0xb695651daa…\` | 12-19 08:53 | XRP | Close Long | $0.7942 | 1874.0000 |
-| \`0xb695651daa…\` | 12-19 08:42 | XRP | Close Long | $0.7980 | 3246.0000 |
-| \`0xb695651daa…\` | 12-19 08:42 | XRP | Close Long | $0.7980 | 3246.0000 |
-| \`0xfe7ce058ed…\` | 12-19 09:37 | xyz:NVDA | Close Short | $141.3000 | 49.1680 |
-| \`0xfe7ce058ed…\` | 12-19 09:37 | xyz:NVDA | Close Short | $141.2900 | 0.5300 |
-| \`0xfe7ce058ed…\` | 12-19 09:37 | xyz:NVDA | Close Short | $141.2900 | 4.3020 |
-| \`0xfe7ce058ed…\` | 12-19 09:37 | xyz:MU | Close Short | $806.0400 | 0.0800 |
-| \`0xfe7ce058ed…\` | 12-19 09:37 | xyz:MU | Close Short | $806.0300 | 0.0520 |
-| \`0xfe7ce058ed…\` | 12-19 09:37 | xyz:MU | Close Short | $806.0300 | 1.8200 |
-| \`0xfe7ce058ed…\` | 12-19 09:37 | xyz:MU | Close Short | $806.0200 | 0.0480 |
-| \`0xfe7ce058ed…\` | 12-19 09:37 | xyz:MU | Close Short | $806.1100 | 0.1320 |
-| \`0x9a80d88c21…\` | 12-19 03:19 | io:ANTH | Close Long | $2,717.0000 | 1.0480 |
-| \`0x9a80d88c21…\` | 12-19 03:19 | io:ANTH | Close Long | $2,717.0000 | 1.1180 |
-| \`0x9a80d88c21…\` | 12-19 03:19 | io:ANTH | Close Long | $2,717.0000 | 0.0270 |
-| \`0x9a80d88c21…\` | 12-19 03:19 | io:ANTH | Close Long | $2,717.0000 | 0.0270 |
-| \`0x9a80d88c21…\` | 12-19 03:19 | io:ANTH | Close Long | $2,717.0000 | 0.0270 |
-| \`0x9a80d88c21…\` | 12-19 03:19 | io:ANTH | Close Long | $2,717.0000 | 0.0270 |
-| \`0x9a80d88c21…\` | 12-19 03:19 | io:ANTH | Close Long | $2,717.0000 | 0.0270 |
-| \`0x9a80d88c21…\` | 12-19 03:19 | io:ANTH | Close Long | $2,717.0000 | 0.0150 |
+| \`0x7fdafde5cf…\` | 12-20 09:44 | HYPE | Open Long | $66.1340 | 0.1900 |
+| \`0x7fdafde5cf…\` | 12-20 09:44 | ZEC | Close Long | $672.1300 | 0.0200 |
+| \`0x7fdafde5cf…\` | 12-20 09:44 | HYPE | Open Long | $66.1340 | 0.3500 |
+| \`0x7fdafde5cf…\` | 12-20 09:44 | HYPE | Open Long | $66.1340 | 0.1900 |
+| \`0x7fdafde5cf…\` | 12-20 09:44 | HYPE | Open Long | $66.1340 | 13.5400 |
+| \`0x7fdafde5cf…\` | 12-20 09:44 | xyz:MU | Open Long | $800.0500 | 0.6110 |
+| \`0x7fdafde5cf…\` | 12-20 09:44 | HYPE | Open Long | $66.1350 | 0.2800 |
+| \`0x7fdafde5cf…\` | 12-20 09:44 | xyz:MU | Open Long | $800.0500 | 0.5900 |
+| \`0x856c350385…\` | 12-19 22:42 | ENA | Open Short | $0.1351 | 5921.0000 |
+| \`0x856c350385…\` | 12-19 22:11 | ENA | Open Short | $0.1372 | 5828.0000 |
+| \`0x856c350385…\` | 12-19 21:57 | ENA | Open Short | $0.1372 | 5831.0000 |
+| \`0x856c350385…\` | 12-19 21:51 | ENA | Open Short | $0.1373 | 5828.0000 |
+| \`0x856c350385…\` | 12-19 21:50 | ENA | Open Short | $0.1374 | 5821.0000 |
+| \`0x856c350385…\` | 12-19 21:48 | ENA | Open Short | $0.1365 | 5862.0000 |
+| \`0x856c350385…\` | 12-19 21:48 | ENA | Open Short | $0.1376 | 1545.0000 |
+| \`0x856c350385…\` | 12-19 21:12 | ENA | Open Short | $0.1323 | 6048.0000 |
 
 The public feed is not audited or guaranteed complete. No wallets are connected or controlled.
