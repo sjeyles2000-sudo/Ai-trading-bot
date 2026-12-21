@@ -1,6 +1,6 @@
 # Public wallet research leaderboard
 
-Fetched: 2026-12-20 09:45 UTC
+Fetched: 2026-12-21 11:12 UTC
 
 **RESEARCH ONLY — NO REAL ORDERS, NO COPY TRADING.**
 
@@ -11,11 +11,11 @@ can invalidate apparent performance. ROI is a source-reported fraction.
 
 | Wallet | Account value USD | 30d PnL USD | 30d ROI | 30d volume USD |
 |---|---:|---:|---:|---:|
-| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $36,422,787 | $28,482,585 | 84.2% | $1,977,375,740 |
-| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $101,993,415 | $26,016,441 | 18.9% | $24,395,190,697 |
-| \`0x218a65e21eddeece7a9df38c6bbdd89f692b7da2\` | $11,402,099 | $14,444,159 | 130.8% | $16,567,849 |
-| \`0x856c35038594767646266bc7fd68dc26480e910d\` | $57,447,304 | $11,338,235 | 26.9% | $1,898,538,558 |
-| \`0xff4cd3826ecee12acd4329aada4a2d3419fc463c\` | $46,196,026 | $7,206,070 | 19.5% | $20,326,768,435 |
+| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $36,987,198 | $25,686,189 | 65.8% | $1,923,730,861 |
+| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $104,077,712 | $24,624,375 | 14.3% | $23,535,963,533 |
+| \`0x856c35038594767646266bc7fd68dc26480e910d\` | $58,682,867 | $15,849,646 | 25.6% | $1,779,548,713 |
+| \`0x218a65e21eddeece7a9df38c6bbdd89f692b7da2\` | $12,673,790 | $12,721,773 | 90.4% | $16,567,849 |
+| \`0x519c721de735f7c9e6146d167852e60d60496a47\` | $29,817,901 | $11,948,241 | 66.9% | $129,598,293 |
 
 ## Recent public fills (last 24h)
 
@@ -23,21 +23,21 @@ Fills are **observations**, not authorized buy signals or evidence of profit.
 
 | Wallet | UTC | Coin | Fill direction | Price USD | Quantity |
 |---|---|---|---|---:|---:|
-| \`0x7fdafde5cf…\` | 12-20 09:44 | HYPE | Open Long | $66.1340 | 0.1900 |
-| \`0x7fdafde5cf…\` | 12-20 09:44 | ZEC | Close Long | $672.1300 | 0.0200 |
-| \`0x7fdafde5cf…\` | 12-20 09:44 | HYPE | Open Long | $66.1340 | 0.3500 |
-| \`0x7fdafde5cf…\` | 12-20 09:44 | HYPE | Open Long | $66.1340 | 0.1900 |
-| \`0x7fdafde5cf…\` | 12-20 09:44 | HYPE | Open Long | $66.1340 | 13.5400 |
-| \`0x7fdafde5cf…\` | 12-20 09:44 | xyz:MU | Open Long | $800.0500 | 0.6110 |
-| \`0x7fdafde5cf…\` | 12-20 09:44 | HYPE | Open Long | $66.1350 | 0.2800 |
-| \`0x7fdafde5cf…\` | 12-20 09:44 | xyz:MU | Open Long | $800.0500 | 0.5900 |
-| \`0x856c350385…\` | 12-19 22:42 | ENA | Open Short | $0.1351 | 5921.0000 |
-| \`0x856c350385…\` | 12-19 22:11 | ENA | Open Short | $0.1372 | 5828.0000 |
-| \`0x856c350385…\` | 12-19 21:57 | ENA | Open Short | $0.1372 | 5831.0000 |
-| \`0x856c350385…\` | 12-19 21:51 | ENA | Open Short | $0.1373 | 5828.0000 |
-| \`0x856c350385…\` | 12-19 21:50 | ENA | Open Short | $0.1374 | 5821.0000 |
-| \`0x856c350385…\` | 12-19 21:48 | ENA | Open Short | $0.1365 | 5862.0000 |
-| \`0x856c350385…\` | 12-19 21:48 | ENA | Open Short | $0.1376 | 1545.0000 |
-| \`0x856c350385…\` | 12-19 21:12 | ENA | Open Short | $0.1323 | 6048.0000 |
+| \`0x7fdafde5cf…\` | 12-21 11:12 | SOL | Open Short | $57.9100 | 10.1600 |
+| \`0x7fdafde5cf…\` | 12-21 11:12 | SOL | Open Short | $57.9100 | 3.4500 |
+| \`0x7fdafde5cf…\` | 12-21 11:12 | BTC | Close Short | $45,125.0000 | 0.0002 |
+| \`0x7fdafde5cf…\` | 12-21 11:12 | BTC | Close Short | $45,125.0000 | 0.0443 |
+| \`0x7fdafde5cf…\` | 12-21 11:12 | BTC | Close Short | $45,125.0000 | 0.0090 |
+| \`0x7fdafde5cf…\` | 12-21 11:12 | BTC | Close Short | $45,125.0000 | 0.0002 |
+| \`0x7fdafde5cf…\` | 12-21 11:12 | BTC | Close Short | $45,125.0000 | 0.0002 |
+| \`0x7fdafde5cf…\` | 12-21 11:12 | BTC | Close Short | $45,125.0000 | 0.0017 |
+| \`0x856c350385…\` | 12-20 22:32 | FARTCOIN | Open Long | $0.0647 | 1565.1000 |
+| \`0x856c350385…\` | 12-20 22:32 | FARTCOIN | Open Long | $0.0648 | 173.6000 |
+| \`0x856c350385…\` | 12-20 22:32 | FARTCOIN | Open Long | $0.0648 | 992.9000 |
+| \`0x856c350385…\` | 12-20 14:00 | ENA | Open Short | $0.1253 | 711.0000 |
+| \`0x856c350385…\` | 12-20 14:00 | ENA | Open Short | $0.1253 | 2840.0000 |
+| \`0x856c350385…\` | 12-20 14:00 | ENA | Open Short | $0.1253 | 2840.0000 |
+| \`0x856c350385…\` | 12-20 14:00 | ENA | Open Short | $0.1267 | 6313.0000 |
+| \`0x856c350385…\` | 12-20 13:12 | ENA | Open Short | $0.1276 | 6270.0000 |
 
 The public feed is not audited or guaranteed complete. No wallets are connected or controlled.
