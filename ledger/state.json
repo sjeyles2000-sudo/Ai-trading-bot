@@ -1,26 +1,26 @@
 {
   "markets": {
     "binance": {
-      "cash": 9975.176066807566,
+      "cash": 9775.672545471414,
       "day_start_equity": 9975.176066807566,
-      "entry_price": 0.0,
-      "last_candle_ms": 1797893999999,
+      "entry_price": 45497.85756,
+      "last_candle_ms": 1797908399999,
       "paused": false,
-      "stop_price": 0.0,
-      "trades": 54,
-      "units": 0.0,
-      "utc_day": "2026-12-21"
+      "stop_price": 44587.90040879999,
+      "trades": 55,
+      "units": 0.004380518727858805,
+      "utc_day": "2026-12-22"
     },
     "hyperliquid": {
-      "cash": 9973.05623635691,
+      "cash": 9773.595111629771,
       "day_start_equity": 9973.05623635691,
-      "entry_price": 0.0,
-      "last_candle_ms": 1797893999999,
+      "entry_price": 45483.7305,
+      "last_candle_ms": 1797908399999,
       "paused": false,
-      "stop_price": 0.0,
-      "trades": 56,
-      "units": 0.0,
-      "utc_day": "2026-12-21"
+      "stop_price": 44574.055889999996,
+      "trades": 57,
+      "units": 0.0043809481032844036,
+      "utc_day": "2026-12-22"
     }
   },
   "version": 1
