@@ -1,6 +1,6 @@
 # Crypto research radar
 
-Updated 2026-12-22 02:22 UTC
+Updated 2026-12-22 09:30 UTC
 
 **RESEARCH ONLY — NO REAL TRADES OR AUTOMATIC MEME-COIN BUYS.**
 Signals are alerts, not predictions; a high FOMO score can mean extreme downside risk.
@@ -9,8 +9,8 @@ Signals are alerts, not predictions; a high FOMO score can mean extreme downside
 
 | Market | Alert | 15m move | Relative 5m volume | Last quote |
 |---|---|---:|---:|---:|
-| Binance BTC spot | NO_SIGNAL | +0.04% | 0.61x | $45,115.99 |
-| Hyperliquid BTC perpetual | NO_SIGNAL | +0.05% | 1.34x | $45,100.00 |
+| Binance BTC spot | NO_SIGNAL | +0.13% | 0.48x | $45,612.06 |
+| Hyperliquid BTC perpetual | NO_SIGNAL | +0.13% | 0.18x | $45,600.00 |
 
 ## Recently profiled token research candidates
 
@@ -21,7 +21,7 @@ No position sizing or buy action is authorized for these tokens.
 
 | Chain | Symbol | Pair age | Liquidity (USD) | 24h volume (USD) | Address |
 |---|---|---:|---:|---:|---|
-| solana | Pilly | 2.4h | $86,706 | $3,429,625 | `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump` |
+| bsc | UPDOG | 4.0h | $391,940 | $15,301,691 | `0x64bDe7A0900e479a84358ba0D687EbFb91060EEc` |
 
 ## Watched Hyperliquid wallets
 
