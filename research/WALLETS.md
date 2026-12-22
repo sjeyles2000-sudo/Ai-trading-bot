@@ -1,6 +1,6 @@
 # Public wallet research leaderboard
 
-Fetched: 2026-12-21 11:12 UTC
+Fetched: 2026-12-22 10:48 UTC
 
 **RESEARCH ONLY — NO REAL ORDERS, NO COPY TRADING.**
 
@@ -11,11 +11,11 @@ can invalidate apparent performance. ROI is a source-reported fraction.
 
 | Wallet | Account value USD | 30d PnL USD | 30d ROI | 30d volume USD |
 |---|---:|---:|---:|---:|
-| \`0x7fdafde5cfb5465924316eced2d3715494c517d1\` | $36,987,198 | $25,686,189 | 65.8% | $1,923,730,861 |
-| \`0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf\` | $104,077,712 | $24,624,375 | 14.3% | $23,535,963,533 |
-| \`0x856c35038594767646266bc7fd68dc26480e910d\` | $58,682,867 | $15,849,646 | 25.6% | $1,779,548,713 |
-| \`0x218a65e21eddeece7a9df38c6bbdd89f692b7da2\` | $12,673,790 | $12,721,773 | 90.4% | $16,567,849 |
-| \`0x519c721de735f7c9e6146d167852e60d60496a47\` | $29,817,901 | $11,948,241 | 66.9% | $129,598,293 |
+| \`0xb695651daa495f59dd2725c6fe98322d8b51a92d\` | $16,695,684 | $8,265,712 | 31.9% | $117,780,928 |
+| \`0xff4cd3826ecee12acd4329aada4a2d3419fc463c\` | $46,706,503 | $8,078,128 | 17.8% | $20,058,639,882 |
+| \`0xf517639a8872e756ac98d3c65507d2ebc25cc032\` | $13,991,524 | $6,693,561 | 71.2% | $5,865,542,404 |
+| \`0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae\` | $34,619,819 | $5,327,242 | 12.0% | $886,203,555 |
+| \`0xe867fbdad3291530e41530301ecb77693850c78e\` | $72,866,003 | $5,239,141 | 7.7% | $81,991,910 |
 
 ## Recent public fills (last 24h)
 
@@ -23,21 +23,37 @@ Fills are **observations**, not authorized buy signals or evidence of profit.
 
 | Wallet | UTC | Coin | Fill direction | Price USD | Quantity |
 |---|---|---|---|---:|---:|
-| \`0x7fdafde5cf…\` | 12-21 11:12 | SOL | Open Short | $57.9100 | 10.1600 |
-| \`0x7fdafde5cf…\` | 12-21 11:12 | SOL | Open Short | $57.9100 | 3.4500 |
-| \`0x7fdafde5cf…\` | 12-21 11:12 | BTC | Close Short | $45,125.0000 | 0.0002 |
-| \`0x7fdafde5cf…\` | 12-21 11:12 | BTC | Close Short | $45,125.0000 | 0.0443 |
-| \`0x7fdafde5cf…\` | 12-21 11:12 | BTC | Close Short | $45,125.0000 | 0.0090 |
-| \`0x7fdafde5cf…\` | 12-21 11:12 | BTC | Close Short | $45,125.0000 | 0.0002 |
-| \`0x7fdafde5cf…\` | 12-21 11:12 | BTC | Close Short | $45,125.0000 | 0.0002 |
-| \`0x7fdafde5cf…\` | 12-21 11:12 | BTC | Close Short | $45,125.0000 | 0.0017 |
-| \`0x856c350385…\` | 12-20 22:32 | FARTCOIN | Open Long | $0.0647 | 1565.1000 |
-| \`0x856c350385…\` | 12-20 22:32 | FARTCOIN | Open Long | $0.0648 | 173.6000 |
-| \`0x856c350385…\` | 12-20 22:32 | FARTCOIN | Open Long | $0.0648 | 992.9000 |
-| \`0x856c350385…\` | 12-20 14:00 | ENA | Open Short | $0.1253 | 711.0000 |
-| \`0x856c350385…\` | 12-20 14:00 | ENA | Open Short | $0.1253 | 2840.0000 |
-| \`0x856c350385…\` | 12-20 14:00 | ENA | Open Short | $0.1253 | 2840.0000 |
-| \`0x856c350385…\` | 12-20 14:00 | ENA | Open Short | $0.1267 | 6313.0000 |
-| \`0x856c350385…\` | 12-20 13:12 | ENA | Open Short | $0.1276 | 6270.0000 |
+| \`0xb695651daa…\` | 12-22 09:52 | xyz:STRC | Open Short | $96.5320 | 2.3000 |
+| \`0xb695651daa…\` | 12-22 09:46 | xyz:STRC | Open Short | $96.5280 | 3.0000 |
+| \`0xb695651daa…\` | 12-22 00:49 | xyz:STRC | Close Short | $96.2840 | 4.3000 |
+| \`0xb695651daa…\` | 12-22 00:48 | xyz:STRC | Close Short | $96.2800 | 4.2000 |
+| \`0xb695651daa…\` | 12-21 23:50 | xyz:STRC | Close Short | $96.2680 | 2.8000 |
+| \`0xb695651daa…\` | 12-21 23:50 | xyz:STRC | Close Short | $96.2680 | 1.7000 |
+| \`0xb695651daa…\` | 12-21 23:46 | xyz:STRC | Close Short | $96.2680 | 4.3000 |
+| \`0xb695651daa…\` | 12-21 22:40 | xyz:STRC | Close Short | $96.5780 | 4.3000 |
+| \`0xf517639a88…\` | 12-22 10:42 | BTC | Close Short | $45,602.0000 | 6.9181 |
+| \`0xf517639a88…\` | 12-22 10:42 | BTC | Close Short | $45,602.0000 | 23.2528 |
+| \`0xf517639a88…\` | 12-22 10:42 | BTC | Close Short | $45,602.0000 | 0.1247 |
+| \`0xf517639a88…\` | 12-22 10:42 | BTC | Close Short | $45,602.0000 | 0.1000 |
+| \`0xf517639a88…\` | 12-22 10:42 | BTC | Close Short | $45,602.0000 | 0.0678 |
+| \`0xf517639a88…\` | 12-22 10:42 | BTC | Close Short | $45,602.0000 | 0.0174 |
+| \`0xf517639a88…\` | 12-22 10:42 | BTC | Close Short | $45,602.0000 | 0.0066 |
+| \`0xf517639a88…\` | 12-22 10:42 | BTC | Close Short | $45,602.0000 | 0.3892 |
+| \`0xfe7ce058ed…\` | 12-22 10:46 | xyz:KIOXIA | Open Short | $55.9780 | 11.0330 |
+| \`0xfe7ce058ed…\` | 12-22 10:46 | xyz:KIOXIA | Open Short | $55.9800 | 2.0690 |
+| \`0xfe7ce058ed…\` | 12-22 10:46 | xyz:KIOXIA | Open Short | $55.9910 | 13.3890 |
+| \`0xfe7ce058ed…\` | 12-22 10:46 | xyz:KIOXIA | Open Short | $55.9940 | 1.6560 |
+| \`0xfe7ce058ed…\` | 12-22 10:46 | xyz:KIOXIA | Open Short | $55.9970 | 4.4640 |
+| \`0xfe7ce058ed…\` | 12-22 10:46 | xyz:KIOXIA | Open Short | $56.0050 | 13.3890 |
+| \`0xfe7ce058ed…\` | 12-22 10:46 | xyz:KIOXIA | Open Short | $56.0100 | 54.0000 |
+| \`0xfe7ce058ed…\` | 12-22 10:40 | xyz:KIOXIA | Open Short | $56.0500 | 99.1230 |
+| \`0xe867fbdad3…\` | 12-22 02:27 | BTC | Close Long | $45,352.0000 | 0.2707 |
+| \`0xe867fbdad3…\` | 12-22 02:27 | BTC | Close Long | $45,352.0000 | 0.0010 |
+| \`0xe867fbdad3…\` | 12-22 02:27 | BTC | Close Long | $45,352.0000 | 0.0992 |
+| \`0xe867fbdad3…\` | 12-22 02:27 | BTC | Close Long | $45,352.0000 | 0.1000 |
+| \`0xe867fbdad3…\` | 12-22 02:27 | BTC | Close Long | $45,352.0000 | 0.0002 |
+| \`0xe867fbdad3…\` | 12-22 02:27 | BTC | Close Long | $45,352.0000 | 0.0022 |
+| \`0xe867fbdad3…\` | 12-22 02:27 | BTC | Close Long | $45,352.0000 | 0.1390 |
+| \`0xe867fbdad3…\` | 12-22 02:27 | BTC | Close Long | $45,352.0000 | 0.0495 |
 
 The public feed is not audited or guaranteed complete. No wallets are connected or controlled.
