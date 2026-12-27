@@ -1,6 +1,6 @@
 # Crypto research radar
 
-Updated 2026-12-27 19:06 UTC
+Updated 2026-12-27 23:13 UTC
 
 **RESEARCH ONLY — NO REAL TRADES OR AUTOMATIC MEME-COIN BUYS.**
 Signals are alerts, not predictions; a high FOMO score can mean extreme downside risk.
@@ -9,8 +9,8 @@ Signals are alerts, not predictions; a high FOMO score can mean extreme downside
 
 | Market | Alert | 15m move | Relative 5m volume | Last quote |
 |---|---|---:|---:|---:|
-| Binance BTC spot | NO_SIGNAL | +0.01% | 0.34x | $50,162.85 |
-| Hyperliquid BTC perpetual | NO_SIGNAL | +0.02% | 0.29x | $50,149.00 |
+| Binance BTC spot | NO_SIGNAL | -0.53% | 2.87x | $49,288.16 |
+| Hyperliquid BTC perpetual | NO_SIGNAL | -0.50% | 3.38x | $49,274.00 |
 
 ## Recently profiled token research candidates
 
@@ -21,7 +21,9 @@ No position sizing or buy action is authorized for these tokens.
 
 | Chain | Symbol | Pair age | Liquidity (USD) | 24h volume (USD) | Address |
 |---|---|---:|---:|---:|---|
-| — | No candidates passing preliminary filters | — | — | — | — |
+| solana | MEOWZILLA | 3.6h | $64,265 | $1,264,606 | `7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump` |
+| solana | RUSHPAD | 2.7h | $69,461 | $1,209,713 | `F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE` |
+| bsc | POPCZ | 2.8h | $102,279 | $1,391,452 | `0xb90A13D1C564e27e692F7688096F017a0D817777` |
 
 ## Watched Hyperliquid wallets
 
