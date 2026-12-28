@@ -1,6 +1,6 @@
 # Public wallet research leaderboard
 
-Fetched: 2026-12-27 10:43 UTC
+Fetched: 2026-12-28 12:28 UTC
 
 **RESEARCH ONLY — NO REAL ORDERS, NO COPY TRADING.**
 
@@ -11,11 +11,11 @@ can invalidate apparent performance. ROI is a source-reported fraction.
 
 | Wallet | Account value USD | 30d PnL USD | 30d ROI | 30d volume USD |
 |---|---:|---:|---:|---:|
-| \`0x9a80d88c21be60e870d07d852390e92d09223cf2\` | $27,946,684 | $10,735,911 | 62.4% | $9,434,819 |
-| \`0xc8b527864ef2ad6dc49de7e99943a3a76ad48891\` | $24,282,653 | $9,887,208 | 68.7% | $347,974,947 |
-| \`0xe657c2b5c2c985f40d1dda3bab6b10220cf3f300\` | $11,175,654 | $9,798,086 | 246.3% | $301,097,317 |
-| \`0x5d2822d7cf7f3aeefa3b92826645b5838b75caca\` | $24,092,224 | $9,592,225 | 66.2% | $81,525,161 |
-| \`0xe867fbdad3291530e41530301ecb77693850c78e\` | $76,519,797 | $7,257,351 | 10.5% | $108,342,391 |
+| \`0xb695651daa495f59dd2725c6fe98322d8b51a92d\` | $13,213,200 | $9,400,467 | 51.5% | $111,340,032 |
+| \`0xf382f419448b471da26225c4f849bb240be5578c\` | $7,410,238 | $4,047,804 | 62.5% | $2,485,775,704 |
+| \`0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05\` | $26,885,665 | $3,391,185 | 11.9% | $187,554,925 |
+| \`0x4c78a97cef589b01bb91dbf893fffa14243d2444\` | $17,240,164 | $3,205,843 | 21.8% | $194,712,213 |
+| \`0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66\` | $47,062,778 | $3,173,511 | 7.2% | $62,960,984 |
 
 ## Recent public fills (last 24h)
 
@@ -23,14 +23,21 @@ Fills are **observations**, not authorized buy signals or evidence of profit.
 
 | Wallet | UTC | Coin | Fill direction | Price USD | Quantity |
 |---|---|---|---|---:|---:|
-| \`0xe657c2b5c2…\` | 12-27 08:25 | BTC | Close Long | $49,900.0000 | 25.0000 |
-| \`0xe867fbdad3…\` | 12-26 13:01 | XMR | Open Short | $400.0000 | 1.0880 |
-| \`0xe867fbdad3…\` | 12-26 13:01 | XMR | Open Short | $400.0000 | 2.2000 |
-| \`0xe867fbdad3…\` | 12-26 13:01 | XMR | Open Short | $400.0000 | 3.1550 |
-| \`0xe867fbdad3…\` | 12-26 13:01 | XMR | Open Short | $400.0000 | 3.1550 |
-| \`0xe867fbdad3…\` | 12-26 13:01 | XMR | Open Short | $400.0000 | 3.1550 |
-| \`0xe867fbdad3…\` | 12-26 13:01 | XMR | Open Short | $400.0000 | 3.1550 |
-| \`0xe867fbdad3…\` | 12-26 13:01 | XMR | Open Short | $400.0000 | 3.8290 |
-| \`0xe867fbdad3…\` | 12-26 13:01 | XMR | Open Short | $400.0000 | 0.0410 |
+| \`0x8af700ba84…\` | 12-28 04:50 | xyz:SP500 | Open Long | $7,401.6000 | 0.0820 |
+| \`0x8af700ba84…\` | 12-28 04:50 | xyz:SP500 | Open Long | $7,401.6000 | 0.9180 |
+| \`0x8af700ba84…\` | 12-28 04:50 | xyz:SP500 | Open Long | $7,401.7000 | 0.0830 |
+| \`0x8af700ba84…\` | 12-28 04:50 | xyz:SP500 | Open Long | $7,401.7000 | 0.2700 |
+| \`0x8af700ba84…\` | 12-28 04:50 | xyz:SP500 | Open Long | $7,401.7000 | 0.6470 |
+| \`0x8af700ba84…\` | 12-28 04:50 | xyz:SP500 | Open Long | $7,401.8000 | 0.1900 |
+| \`0x8af700ba84…\` | 12-28 04:50 | xyz:SP500 | Open Long | $7,401.7000 | 0.2700 |
+| \`0x8af700ba84…\` | 12-28 04:50 | xyz:SP500 | Open Long | $7,401.6000 | 0.2700 |
+| \`0x4c78a97cef…\` | 12-28 12:19 | xyz:ANT | Open Long | $153.1100 | 18.4700 |
+| \`0x4c78a97cef…\` | 12-28 12:19 | xyz:ANT | Open Long | $153.1100 | 6.5300 |
+| \`0x4c78a97cef…\` | 12-28 12:00 | xyz:ANT | Open Long | $153.3600 | 1.5200 |
+| \`0x4c78a97cef…\` | 12-28 12:00 | xyz:ANT | Open Long | $153.3600 | 1.7300 |
+| \`0x4c78a97cef…\` | 12-28 12:00 | xyz:ANT | Open Long | $153.3600 | 6.5200 |
+| \`0x4c78a97cef…\` | 12-28 12:00 | xyz:ANT | Open Long | $153.3600 | 2.8100 |
+| \`0x4c78a97cef…\` | 12-28 12:00 | xyz:ANT | Open Long | $153.3600 | 2.8100 |
+| \`0x4c78a97cef…\` | 12-28 12:00 | xyz:ANT | Open Long | $153.3600 | 0.7100 |
 
 The public feed is not audited or guaranteed complete. No wallets are connected or controlled.
