@@ -1,6 +1,6 @@
 # Public wallet research leaderboard
 
-Fetched: 2026-12-29 11:40 UTC
+Fetched: 2026-12-30 11:16 UTC
 
 **RESEARCH ONLY — NO REAL ORDERS, NO COPY TRADING.**
 
@@ -11,11 +11,11 @@ can invalidate apparent performance. ROI is a source-reported fraction.
 
 | Wallet | Account value USD | 30d PnL USD | 30d ROI | 30d volume USD |
 |---|---:|---:|---:|---:|
-| \`0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae\` | $36,120,465 | $12,539,244 | 34.0% | $780,547,775 |
-| \`0xc8b527864ef2ad6dc49de7e99943a3a76ad48891\` | $24,298,431 | $9,400,607 | 63.1% | $268,569,379 |
-| \`0x9a80d88c21be60e870d07d852390e92d09223cf2\` | $27,727,064 | $9,062,804 | 48.6% | $9,434,819 |
-| \`0xe657c2b5c2c985f40d1dda3bab6b10220cf3f300\` | $10,507,069 | $8,569,237 | 188.8% | $289,358,551 |
-| \`0x8def9f50456c6c4e37fa5d3d57f108ed23992dae\` | $513,693 | $7,012,809 | 26.0% | $132,727,363 |
+| \`0x024294c53a69c1e6b39810b3fac87385752fffa1\` | $29,480,246 | $9,530,348 | 38.2% | $847,720,309 |
+| \`0x5d2822d7cf7f3aeefa3b92826645b5838b75caca\` | $22,941,167 | $8,441,168 | 58.2% | $81,525,161 |
+| \`0xfc667adba8d4837586078f4fdcdc29804337ca06\` | $56,288,911 | $6,057,572 | 7.5% | $3,910,214,489 |
+| \`0x874226b22939904f436ff0434e1fd0ab257c8427\` | $8,364,700 | $5,051,394 | 148.0% | $189,527,214 |
+| \`0xf382f419448b471da26225c4f849bb240be5578c\` | $7,621,637 | $4,619,114 | 147.6% | $2,369,922,273 |
 
 ## Recent public fills (last 24h)
 
@@ -23,21 +23,29 @@ Fills are **observations**, not authorized buy signals or evidence of profit.
 
 | Wallet | UTC | Coin | Fill direction | Price USD | Quantity |
 |---|---|---|---|---:|---:|
-| \`0xfe7ce058ed…\` | 12-29 11:39 | PUMP | Close Short | $0.0035 | 46673.0000 |
-| \`0xfe7ce058ed…\` | 12-29 11:39 | PUMP | Close Short | $0.0035 | 27123.0000 |
-| \`0xfe7ce058ed…\` | 12-29 11:39 | PUMP | Close Short | $0.0035 | 147045.0000 |
-| \`0xfe7ce058ed…\` | 12-29 11:39 | PUMP | Close Short | $0.0035 | 66432.0000 |
-| \`0xfe7ce058ed…\` | 12-29 11:39 | PUMP | Close Short | $0.0035 | 3843.0000 |
-| \`0xfe7ce058ed…\` | 12-29 11:39 | PUMP | Close Short | $0.0035 | 49729.0000 |
-| \`0xfe7ce058ed…\` | 12-29 11:39 | PUMP | Close Short | $0.0035 | 46616.0000 |
-| \`0xfe7ce058ed…\` | 12-29 11:39 | PUMP | Close Short | $0.0035 | 4423.0000 |
-| \`0xe657c2b5c2…\` | 12-29 09:52 | xyz:GOLD | Open Long | $3,610.0000 | 23.8865 |
-| \`0xe657c2b5c2…\` | 12-29 09:52 | xyz:GOLD | Open Long | $3,610.0000 | 0.1461 |
-| \`0xe657c2b5c2…\` | 12-29 09:52 | xyz:GOLD | Open Long | $3,610.0000 | 0.0305 |
-| \`0xe657c2b5c2…\` | 12-29 09:52 | xyz:GOLD | Open Long | $3,610.0000 | 0.0304 |
-| \`0xe657c2b5c2…\` | 12-29 09:52 | xyz:GOLD | Open Long | $3,610.0000 | 1.9503 |
-| \`0xe657c2b5c2…\` | 12-29 09:52 | xyz:GOLD | Open Long | $3,610.0000 | 1.9503 |
-| \`0xe657c2b5c2…\` | 12-29 09:52 | xyz:GOLD | Open Long | $3,610.0000 | 0.0304 |
-| \`0xe657c2b5c2…\` | 12-29 09:52 | xyz:GOLD | Open Long | $3,610.0000 | 6.3049 |
+| \`0x024294c53a…\` | 12-30 11:16 | xyz:MU | Open Short | $716.2600 | 2.7920 |
+| \`0x024294c53a…\` | 12-30 11:16 | xyz:MU | Open Short | $716.2700 | 1.0300 |
+| \`0x024294c53a…\` | 12-30 11:16 | xyz:MU | Open Short | $716.2700 | 1.0570 |
+| \`0x024294c53a…\` | 12-30 11:16 | xyz:MU | Open Short | $716.2800 | 2.7920 |
+| \`0x024294c53a…\` | 12-30 11:16 | xyz:MU | Open Short | $716.3000 | 2.7920 |
+| \`0x024294c53a…\` | 12-30 11:15 | xyz:MU | Open Short | $715.5900 | 1.3970 |
+| \`0x024294c53a…\` | 12-30 11:15 | xyz:MU | Open Short | $715.5900 | 2.7950 |
+| \`0x024294c53a…\` | 12-30 11:15 | xyz:MU | Open Short | $715.6100 | 2.7950 |
+| \`0xfc667adba8…\` | 12-30 11:15 | NEAR | Open Short | $2.4220 | 109.0000 |
+| \`0xfc667adba8…\` | 12-30 11:14 | NEAR | Open Short | $2.4125 | 109.0000 |
+| \`0xfc667adba8…\` | 12-30 11:13 | xyz:ANT | Open Long | $152.7800 | 0.1300 |
+| \`0xfc667adba8…\` | 12-30 11:13 | XRP | Open Long | $0.7555 | 6000.0000 |
+| \`0xfc667adba8…\` | 12-30 11:13 | ETH | Close Short | $1,577.8000 | 20.0000 |
+| \`0xfc667adba8…\` | 12-30 11:13 | xyz:DRAM | Close Short | $38.6050 | 63.9000 |
+| \`0xfc667adba8…\` | 12-30 11:13 | ETH | Close Short | $1,578.5000 | 20.0000 |
+| \`0xfc667adba8…\` | 12-30 11:13 | xyz:DRAM | Close Short | $38.6050 | 78.9000 |
+| \`0x874226b229…\` | 12-30 10:47 | VVV | Open Long | $36.6000 | 2.0300 |
+| \`0x874226b229…\` | 12-30 10:47 | VVV | Open Long | $36.6000 | 4.3700 |
+| \`0x874226b229…\` | 12-30 10:47 | VVV | Open Long | $36.6000 | 2.7300 |
+| \`0x874226b229…\` | 12-30 10:47 | VVV | Open Long | $36.6000 | 2.7300 |
+| \`0x874226b229…\` | 12-30 10:47 | VVV | Open Long | $36.6000 | 2.7300 |
+| \`0x874226b229…\` | 12-30 10:47 | VVV | Open Long | $36.6000 | 2.7300 |
+| \`0x874226b229…\` | 12-30 10:47 | VVV | Open Long | $36.6000 | 11.4800 |
+| \`0x874226b229…\` | 12-30 10:47 | VVV | Open Long | $36.6000 | 2.7300 |
 
 The public feed is not audited or guaranteed complete. No wallets are connected or controlled.
